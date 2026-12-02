@@ -1,16 +1,15 @@
 # Mëva project rules (always apply)
 
-## Product visuals — NON-NEGOTIABLE
-- Gummies are GLOSSY, smooth and shiny. NEVER sugar-coated, sugar-dusted, matte, frosted or sandy. (Sara has had to repeat this; do not make her say it again.)
-- Shape: cone/pyramid. Colour: deep magenta-purple, translucent. Not round, not red, not bears.
-- Every image prompt that shows gummies must say: "glossy, smooth, shiny, wet-look surface, NO sugar coating, no sugar crystals, no dusting".
-- Check every generated image at full size for sugar texture before showing Sara. Reject any with sugar.
-- Never reuse old sugar-coated assets (e.g. meva6-hand.jpg, meva7-macro.jpg, meva7-hand.jpg, early r1 images).
-- Jar: clear glass, SILVER lid, pink-coral label with thin gold borders: "mëva / MAGNESIUM / BERRY GUMMIES / 180mg magnesium · 2 a day / FOOD SUPPLEMENT · 60 GUMMIES".
+## Product visuals — NON-NEGOTIABLE (UPDATED 2 Dec: Sara sent photos of the REAL gummies)
+- The real gummies are SOFT MATTE (satin, not glossy, not wet-look), smooth, rounded BELL/DOME shape (soft rounded cone with a flat base, no sharp point), colour raspberry-pink / mauve-rose (not deep purple, not red). Slightly translucent at the edges.
+- They are NOT sugar-coated: no sugar crystals, no sandy or dusted texture — a smooth even matte skin.
+- Every image prompt with gummies must say: "soft matte satin surface, smooth, rounded bell/dome shape with flat base, raspberry-pink mauve colour, NOT glossy, NOT wet-look, NO sugar coating, no sugar crystals".
+- Reference photos from Sara (2 Dec): the real gummies (3 on white) and the real jar render. Use them as references; reject outputs whose gummies look glossy, sharp-pointed or deep purple.
+- Jar: the real 250ml round clear PET bottle (taller than wide, rounded shoulders, height about 1.6× the width), brushed SILVER lid. Label: pink-coral with thin gold borders: "mëva / MAGNESIUM / BERRY GUMMIES / 180mg magnesium · 2 a day / FOOD SUPPLEMENT · 60 GUMMIES".
+- Old images with glossy deep-purple pyramid gummies (all images made before 2 Dec, incl. the Christmas ads A/B/C v2) no longer match the product and must not be used in new ads; replace them on the site.
 
-## Product master image (Sara approved, 18 Nov)
-- THE product looks exactly like `meva/assets/product-photos/PRODUCT-MASTER-jar-with-berries.png`: clear glass jar, brushed silver knurled lid, pink-coral label with thin gold lines, 'mëva' in black bold, 'MAGNESIUM / BERRY GUMMIES / 180mg magnesium · 2 a day / FOOD SUPPLEMENT · 60 GUMMIES', full of glossy translucent deep magenta pyramid gummies.
-- Higgsfield media id for this master: 46327c51-a76d-4514-8f9e-5758422e4649. Use it as the reference whenever the jar appears. Reject any output whose jar, label or gummies differ.
+## Product master image
+- OLD master (18 Nov) `meva/assets/product-photos/PRODUCT-MASTER-jar-with-berries.png` / Higgsfield 46327c51-a76d-4514-8f9e-5758422e4649: label and lid are right, but its gummies are glossy pyramids — use it ONLY for the label/lid, and always add the real-gummy reference + the matte wording above.
 
 ## Women in imagery — NON-NEGOTIABLE
 - Target is women 45–65, so models must look 45–55 mostly: vibrant, stylish, modern. Mix ages from mid-40s upward.
@@ -19,8 +18,8 @@
 
 ## Image generation tool — Sara's instruction (updated 24 Nov)
 - Do NOT use Soul (`soul_2`) any more (Sara, 24 Nov: "ما تستخدم سول").
-- Generate images in Higgsfield with `gpt_image_2_6`. Whenever the jar appears, pass the product master 46327c51-a76d-4514-8f9e-5758422e4649 as a reference; describe the glossy gummies in the prompt.
-- Still check label text and gummy gloss at full size before showing Sara.
+- Generate images in Higgsfield with `gpt_image_2_6`. Whenever the jar appears, pass the label master 46327c51 AND Sara's real-gummy and real-jar photos as references; describe the MATTE bell-shaped raspberry-pink gummies in the prompt.
+- Still check label text, jar shape and the matte gummy finish at full size before showing Sara.
 
 ## Shopify themes workflow (18 Nov)
 - LIVE: "Mëva - LIVE" id 146111430715 (published 19 Nov: product page = 16 Nov version, meva-pdp). Writes to live are blocked.
