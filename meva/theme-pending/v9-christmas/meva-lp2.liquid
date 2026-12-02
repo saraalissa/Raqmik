@@ -34,7 +34,7 @@
   if wl
     assign cta_url = '#club'
     assign cta_txt = 'Join the No Drama Club'
-    assign cta_sub = 'Founding 500 · 20% off · Nothing to pay today'
+    assign cta_sub = 'Nothing to pay today'
   else
     assign cta_url = '#offer'
     assign cta_txt = 'Pick my pack'
@@ -139,7 +139,7 @@ body:has(.lpx) .hnav{display:none!important}
 </style>
 {%- capture img_hero -%}{%- if section.settings.hero_image != blank -%}{{ section.settings.hero_image | image_url: width: 1200 | image_tag: alt: section.settings.hero_image.alt, loading: 'eager', fetchpriority: 'high', sizes: '(max-width: 860px) 100vw, 50vw' }}{%- endif -%}{%- endcapture -%}
 <div class="mv5 lpx">
-  <a class="lpx-top" href="{{ cta_url }}">{%- if wl -%}Launching soon <span>·</span> <b>Founding 500: 20% off</b>{%- else -%}Free UK delivery on 2+ jars <span>·</span> <b>First-jar guarantee</b>{%- endif -%}</a>
+  <a class="lpx-top" href="{{ cta_url }}">{%- if wl -%}Launching soon{%- else -%}Free UK delivery on 2+ jars <span>·</span> <b>First-jar guarantee</b>{%- endif -%}</a>
 
   {%- if xm_on -%}<div class="wrap" style="padding-top:14px">{% render 'meva-xmas-strip', big: true %}</div>{%- endif -%}
   <section class="lpx-hero"><div class="wrap">
@@ -149,7 +149,7 @@ body:has(.lpx) .hnav{display:none!important}
       <p class="dek"><b>You look after everyone. So who&#39;s looking after you?</b> Here&#39;s the straight version: two berry gummies a day, 180mg of magnesium, and only the claims UK law allows. No miracle talk. No drama.</p>
       <div class="cta"><a class="btn" href="{{ cta_url }}">{{ cta_txt }} →</a><small>{{ cta_sub }}</small></div>
     </div>
-    <div class="pic">{{ img_hero }}{%- if wl -%}<span class="lpx-seal"><span><b>20%</b>off for the<br>Founding 500</span></span>{%- endif -%}</div>
+    <div class="pic">{{ img_hero }}{%- if wl -%}{%- endif -%}</div>
   </div></section>
 
   <section class="lpx-list"><div class="wrap">
@@ -251,7 +251,7 @@ body:has(.lpx) .hnav{display:none!important}
   <section class="lpx-club"><div class="wrap">{% render 'meva-club-form', fid: 'club' %}</div></section>
   {%- endif -%}
 
-  <div class="lpx-sbar"><div>{%- if wl -%}<b>Founding 500 · 20% off</b><small>Launching soon · Nothing to pay today</small>{%- else -%}<b>{{ lbl2 }} · {{ v2.price | money }}</b><small>Free UK delivery · First-jar guarantee</small>{%- endif -%}</div><a class="btn" href="{{ cta_url }}">{%- if wl -%}Join the club{%- else -%}Pick my pack{%- endif -%}</a></div>
+  <div class="lpx-sbar"><div>{%- if wl -%}<b>Launching soon</b><small>Nothing to pay today</small>{%- else -%}<b>{{ lbl2 }} · {{ v2.price | money }}</b><small>Free UK delivery · First-jar guarantee</small>{%- endif -%}</div><a class="btn" href="{{ cta_url }}">{%- if wl -%}Join the club{%- else -%}Pick my pack{%- endif -%}</a></div>
 </div>
 
 {% schema %}
