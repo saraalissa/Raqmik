@@ -1,0 +1,176 @@
+{%- comment -%}
+  Mëva offer page (funnel rebuild, 2 Dec 2026). Destination for offer ads (Christmas 3-for-2).
+  Structure (from the competitor study, honest version): her day first -> offer + pack picker in the first screen
+  -> "sound familiar?" checklist -> the 5 authorised claims -> what's in it (incl. sugar) -> routine (not results)
+  -> fair comparison -> guarantee -> FAQ. Buy box after every 1-2 blocks. Only GB-authorised claims.
+{%- endcomment -%}
+{%- assign brand = 'Mëva' -%}
+{%- assign op_now = 'now' | date: '%s' | plus: 0 -%}
+<style>
+body:has(.fz) .hnav,body:has(.fz) .mnav{display:none!important}
+.mv5 .fz{--w:720px;padding-bottom:20px}
+.mv5 .fz .wrap{max-width:var(--w)}
+.mv5 .fz-bar{background:var(--plum);color:#fbe7ef;text-align:center;font-size:13px;font-weight:700;padding:9px 14px;letter-spacing:.02em}
+.mv5 .fz-bar b{color:var(--butter)}
+.mv5 .fz-hero{padding:clamp(16px,3vw,40px) 0 4px}
+.mv5 .fz-hero .kick{margin:0}
+.mv5 .fz h1{font-size:clamp(32px,5.2vw,52px);line-height:1.03;letter-spacing:-.03em;margin:8px 0 10px;color:var(--plum)}
+.mv5 .fz h1 em{font-style:normal;color:var(--berry)}
+.mv5 .fz .dek{font-size:17.5px;line-height:1.55;color:#5a3e4d;margin:0 0 12px}
+.mv5 .fz .dek b{color:var(--plum)}
+.mv5 .fz-img{border-radius:24px;overflow:hidden;background:var(--lilac);margin:12px 0 4px}
+.mv5 .fz-img img{display:block;width:100%;height:auto}
+.mv5 .fz-pills{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.mv5 .fz-pills li{background:var(--lilac);color:var(--plum);font-weight:700;font-size:13px;border-radius:999px;padding:6px 11px}
+.mv5 .fz-sec{padding:clamp(26px,4vw,44px) 0;border-top:1.5px solid var(--line)}
+.mv5 .fz-sec.c{background:var(--cream);border-top:0}
+.mv5 .fz h2{font-size:clamp(26px,3.8vw,36px);line-height:1.1;letter-spacing:-.02em;margin:6px 0 12px;color:var(--plum)}
+.mv5 .fz p{font-size:17px;line-height:1.65;color:#5a3e4d;margin:0 0 12px}
+.mv5 .fz p b{color:var(--plum)}
+.mv5 .fz-chk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mv5 .fz-chk li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:13px 14px;font-weight:700;color:var(--plum);font-size:16px;line-height:1.4}
+.mv5 .fz-chk li:before{content:"";flex:0 0 22px;height:22px;border-radius:7px;border:2px solid var(--berry);margin-top:1px}
+.mv5 .fz p.fz-note{background:var(--plum);color:#fff;border-radius:18px;padding:14px 16px;font-weight:700;font-size:16px;line-height:1.45;margin-top:12px}
+.mv5 .fz-cl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mv5 .fz-cl li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-weight:700;color:var(--plum);font-size:16.5px;line-height:1.4}
+.mv5 .fz-cl li:before{content:"\2713";width:28px;height:28px;border-radius:50%;background:var(--butter);display:flex;align-items:center;justify-content:center;font-size:15px}
+.mv5 .fz-fine{font-size:12.5px!important;color:var(--muted)!important;line-height:1.5!important;margin-top:10px!important}
+.mv5 .fz-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 14px}
+.mv5 .fz-facts div{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:14px}
+.mv5 .fz-facts b{display:block;font-family:var(--display);font-weight:900;font-size:27px;line-height:1;color:var(--berry);letter-spacing:-.03em}
+.mv5 .fz-facts span{display:block;font-size:13.5px;font-weight:600;color:var(--plum);margin-top:6px;line-height:1.35}
+.mv5 .fz-tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:3px solid var(--lilac);margin-left:10px}
+.mv5 .fz-tl li{position:relative;padding:0 0 18px 22px}
+.mv5 .fz-tl li:before{content:"";position:absolute;left:-9px;top:3px;width:15px;height:15px;border-radius:50%;background:var(--berry);box-shadow:0 0 0 4px #fff}
+.mv5 .fz-tl b{display:block;color:var(--plum);font-size:16.5px}
+.mv5 .fz-tl span{display:block;color:#5a3e4d;font-size:15.5px;line-height:1.55;margin-top:2px}
+.mv5 .fz-tbl{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1.5px solid var(--line);border-radius:18px;overflow:hidden;font-size:14px}
+.mv5 .fz-tbl th,.mv5 .fz-tbl td{padding:11px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.35;color:#5a3e4d}
+.mv5 .fz-tbl tr:last-child th,.mv5 .fz-tbl tr:last-child td{border-bottom:0}
+.mv5 .fz-tbl thead th{background:var(--lilac);color:var(--plum);font-weight:800;font-size:13px}
+.mv5 .fz-tbl tbody th{font-weight:700;color:var(--plum);width:34%}
+.mv5 .fz-tbl td.us{background:#fff4f6;font-weight:700;color:var(--plum)}
+.mv5 .fz-g{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:#fff;border:2px dashed var(--berry);border-radius:22px;padding:16px}
+.mv5 .fz-g .seal{width:78px;height:78px;border-radius:50%;background:var(--butter);color:var(--plum);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display);font-weight:900;font-size:24px;line-height:.9;text-align:center}
+.mv5 .fz-g .seal small{font-family:var(--body);font-size:9.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.mv5 .fz-g p{margin:0!important;font-size:15.5px!important}
+.mv5 .fz-faq{display:grid;gap:8px}
+.mv5 .fz-faq details{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.mv5 .fz-faq summary{font-weight:800;color:var(--plum);cursor:pointer;font-size:16px}
+.mv5 .fz-faq details p{margin:8px 0 0;font-size:15.5px}
+.mv5 .fz-sb{display:none}
+@media (max-width:900px){
+  .mv5 .fz-sb{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1.5px solid var(--line);align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+  .mv5 .fz-sb.on{transform:none}
+  .mv5 .fz-sb b{display:block;font-family:var(--display);font-weight:900;color:var(--plum);font-size:15px;line-height:1.15}
+  .mv5 .fz-sb small{display:block;font-size:12px;color:var(--muted)}
+  .mv5 .fz-sb .btn{min-height:48px;padding:0 18px;white-space:nowrap}
+  .mv5 .fz{padding-bottom:80px}
+}
+</style>
+<div class="mv5"><div class="fz">
+  <div class="fz-bar">{% if op_now <= 1798156799 %}<b>Christmas offer:</b> buy 2 jars, get the 3rd free &middot; ends Wed 24 Dec{% else %}Free UK delivery on 2+ jars &middot; First-jar guarantee{% endif %}</div>
+
+  <header class="fz-hero"><div class="wrap">
+    <p class="kick">Magnesium berry gummies &middot; 2 a day</p>
+    <h1>Running on tea by 3pm? <em>Two berry gummies a day.</em></h1>
+    <p class="dek"><b>180mg magnesium in your two a day, printed on the front of the jar.</b> Magnesium contributes to the reduction of tiredness and fatigue. Chew two with your morning tea: about ten seconds, no water, no big tablets.</p>
+    <div class="fz-img">{{ 'm9-hero.jpg' | file_img_url: '1100x' | img_tag: 'A woman reading with a cup of tea next to a jar of Mëva magnesium berry gummies' }}</div>
+    <ul class="fz-pills"><li>180mg &middot; 48% NRV</li><li>Natural berry flavour</li><li>Vegan</li><li>No subscription</li></ul>
+    <div id="fz-top">{% render 'meva-buybox', bb_id: 'bb1' %}</div>
+  </div></header>
+
+  <section class="fz-sec"><div class="wrap">
+    <p class="kick">Sound familiar?</p>
+    <h2>Tick the ones that sound like your week.</h2>
+    <ul class="fz-chk">
+      <li>By mid-afternoon you&#39;re running on tea and willpower.</li>
+      <li>You hold everyone else&#39;s day together, and yours comes last.</li>
+      <li>There&#39;s a tub of something in the cupboard you stopped taking.</li>
+      <li>Big tablets feel like a chore, so you skip them.</li>
+      <li>You&#39;d like to know exactly how much you&#39;re actually taking.</li>
+    </ul>
+    <p class="fz-note">Two or more? {{ brand }} was made for women like you: one clear dose, in a gummy you&#39;ll actually keep taking.</p>
+  </div></section>
+
+  <section class="fz-sec c"><div class="wrap">
+    <p class="kick">What magnesium does</p>
+    <h2>Five things UK law lets us say. Word for word.</h2>
+    <ul class="fz-cl">
+      <li>Contributes to the reduction of tiredness and fatigue</li>
+      <li>Contributes to normal energy-yielding metabolism</li>
+      <li>Contributes to normal psychological function</li>
+      <li>Contributes to normal functioning of the nervous system</li>
+      <li>Contributes to normal muscle function</li>
+    </ul>
+    <p class="fz-fine">These are UK-authorised health claims for magnesium. We don&#39;t add anything to them. Food supplements should not be used as a substitute for a varied, balanced diet and a healthy lifestyle.</p>
+    {% render 'meva-buybox', bb_id: 'bb2', compact: true %}
+  </div></section>
+
+  <section class="fz-sec"><div class="wrap">
+    <p class="kick">What&#39;s in the jar</p>
+    <h2>Everything printed. Including the sugar.</h2>
+    <div class="fz-facts">
+      <div><b>180mg</b><span>magnesium in 2 gummies (48% NRV), from magnesium citrate</span></div>
+      <div><b>2.56g</b><span>sugar a day (1.28g per gummy). It&#39;s a gummy, and we say so.</span></div>
+      <div><b>12 kcal</b><span>for your two a day</span></div>
+      <div><b>60</b><span>gummies a jar: 30 days at 2 a day</span></div>
+    </div>
+    <div class="fz-img">{{ 'meva-nutrition-information.png' | file_img_url: '1100x' | img_tag: 'Mëva nutrition information and full ingredients' }}</div>
+    <p class="fz-fine">Ingredients: glucose syrup, sugar, magnesium citrate, water, pectin (gelling agent), citric acid (acid), tri-sodium citrate (acidity regulator), spirulina (natural colour), anthocyanins (natural colour), coconut oil (oil coating), natural flavouring, carnauba wax (glazing agent). Suitable for vegetarians and vegans. No declared allergens.</p>
+  </div></section>
+
+  <section class="fz-sec c"><div class="wrap">
+    <p class="kick">How it fits into your day</p>
+    <h2>Your first jar, day by day.</h2>
+    <ol class="fz-tl">
+      <li><b>Day 1</b><span>Put the jar next to the kettle, where you&#39;ll see it every morning. Chew two gummies with your tea.</span></li>
+      <li><b>Week 1&ndash;2</b><span>It becomes part of the morning, like brushing your teeth. It tastes like a treat, which makes it easier to keep up.</span></li>
+      <li><b>Day 30</b><span>Jar finished. You decide how your days have felt. Not for you? Email us within 45 days of delivery and we refund your first jar.</span></li>
+    </ol>
+    {% render 'meva-buybox', bb_id: 'bb3', compact: true %}
+  </div></section>
+
+  <section class="fz-sec"><div class="wrap">
+    <p class="kick">A fair comparison</p>
+    <h2>Gummy, tablet or powder?</h2>
+    <table class="fz-tbl">
+      <thead><tr><th></th><th>{{ brand }}</th><th>Typical tablet</th><th>Typical powder</th></tr></thead>
+      <tbody>
+        <tr><th>How you take it</th><td class="us">Chew 2 gummies</td><td>Swallow with water</td><td>Mix into a drink</td></tr>
+        <tr><th>Magnesium per day shown on the front</th><td class="us">Yes, 180mg</td><td>Varies, check the back</td><td>Varies, check the back</td></tr>
+        <tr><th>Sugar</th><td class="us">2.56g a day</td><td>Usually none</td><td>Varies</td></tr>
+        <tr><th>Price per mg</th><td class="us">Higher than most tablets</td><td>Usually lowest</td><td>Varies</td></tr>
+        <tr><th>Refund on an opened jar</th><td class="us">Yes, your first jar</td><td>Check the brand</td><td>Check the brand</td></tr>
+      </tbody>
+    </table>
+    <p class="fz-fine">General comparison of product types, not of any named brand. If you happily take tablets every day, they&#39;re usually cheaper per mg. {{ brand }} is for women who want a dose they can read and a routine they&#39;ll keep.</p>
+  </div></section>
+
+  <section class="fz-sec c"><div class="wrap">
+    <div class="fz-g"><div class="seal">1st<small>jar</small><small>guarantee</small></div><p><b>Finish your first jar. Not for you? We&#39;ll refund it.</b> Email us within 45 days of delivery. First order only, one per household. Bought more than one jar? Send the unopened ones back and we&#39;ll refund those too. <a href="{{ routes.root_url }}pages/refunds">Full terms</a>.</p></div>
+    <div id="fz-end">{% render 'meva-buybox', bb_id: 'bb4' %}</div>
+    <div class="fz-faq">
+      <details><summary>When will it arrive?</summary><p>This is our first batch: processing takes 2&ndash;3 business days, then Royal Mail Tracked delivery takes up to 12 business days. Most orders won&#39;t arrive before Christmas.</p></details>
+      <details><summary>Is there a subscription?</summary><p>No. Every order is a one-off purchase. Nothing renews.</p></details>
+      <details><summary>How many do I take?</summary><p>Adults: two gummies a day, chewed. Do not exceed the stated dose.</p></details>
+      <details><summary>What do they taste like?</summary><p>Natural berry flavour. Soft and chewy with a smooth matte finish, never chalky.</p></details>
+      <details><summary>Can I take it with medication, or if I&#39;m pregnant?</summary><p>Please check with your GP or pharmacist first. Not suitable during pregnancy or breastfeeding unless advised by a healthcare professional.</p></details>
+    </div>
+    <p class="fz-fine">Food supplement. Do not exceed the stated dose. Food supplements should not be used as a substitute for a varied diet and a healthy lifestyle. Keep out of reach of children.</p>
+  </div></section>
+</div>
+<div class="fz-sb" id="fz-sb"><div><b>180mg. On the front.</b><small>{% if op_now <= 1798156799 %}Buy 2, get 1 free &middot; ends 24 Dec{% else %}Free UK delivery on 2+ jars{% endif %}</small></div><a class="btn" href="#fz-end">Choose pack &rarr;</a></div>
+</div>
+<script>
+(function(){
+  var sb=document.getElementById('fz-sb');if(!sb||!('IntersectionObserver' in window))return;
+  var boxes=document.querySelectorAll('.mbb'),vis=new Set();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});sb.classList.toggle('on',vis.size===0&&window.scrollY>300)});
+  boxes.forEach(function(b){io.observe(b)});
+  window.addEventListener('scroll',function(){sb.classList.toggle('on',vis.size===0&&window.scrollY>300)},{passive:true});
+})();
+</script>
+{% schema %}
+{ "name": "Mëva offer page (funnel)", "settings": [], "presets": [{ "name": "Mëva offer page (funnel)" }] }
+{% endschema %}

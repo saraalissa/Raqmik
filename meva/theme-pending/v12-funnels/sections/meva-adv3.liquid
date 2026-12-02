@@ -1,0 +1,132 @@
+{%- comment -%}
+  Mëva advertorial (funnel rebuild, 2 Dec 2026). For the "no hunting for the number" ad (1.4).
+  Brand voice, clearly labelled as Mëva's own page. No invented people, reviews or numbers.
+  Skeleton from the category's advertorials (hook -> problem -> mechanism -> reveal -> routine -> fork close), honest content.
+{%- endcomment -%}
+{%- assign brand = 'Mëva' -%}
+{%- assign a_now = 'now' | date: '%s' | plus: 0 -%}
+<style>
+body:has(.fa) .hnav,body:has(.fa) .mnav{display:none!important}
+.mv5 .fa .wrap{max-width:680px}
+.mv5 .fa-ad{background:var(--plum);color:#f3dbe7;text-align:center;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px}
+.mv5 .fa-hero{padding:clamp(18px,3.5vw,44px) 0 6px}
+.mv5 .fa h1{font-size:clamp(31px,4.9vw,48px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 10px;color:var(--plum)}
+.mv5 .fa h1 em{font-style:normal;color:var(--berry)}
+.mv5 .fa .by{font-size:13.5px;color:var(--muted);font-weight:600;margin:0 0 14px}
+.mv5 .fa p{font-size:17.5px;line-height:1.72;color:#4f3543;margin:0 0 14px}
+.mv5 .fa p b{color:var(--plum)}
+.mv5 .fa h2{font-size:clamp(24px,3.4vw,32px);line-height:1.12;letter-spacing:-.02em;margin:30px 0 10px;color:var(--plum)}
+.mv5 .fa-img{border-radius:22px;overflow:hidden;background:var(--lilac);margin:16px 0}
+.mv5 .fa-img img{display:block;width:100%;height:auto}
+.mv5 .fa-img figcaption{font-size:12.5px;color:var(--muted);padding:8px 12px;background:#fff}
+.mv5 .fa-lbl{background:#fffdf8;border:1.5px dashed rgba(92,22,56,.35);border-radius:18px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px;color:#3b2230;display:grid;gap:7px;margin:14px 0}
+.mv5 .fa-lbl .r{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted rgba(0,0,0,.2);padding-bottom:7px}
+.mv5 .fa-lbl .r:last-of-type{border-bottom:0;padding-bottom:0}
+.mv5 .fa-lbl .q{color:var(--berry);font-weight:800}
+.mv5 .fa-lbl small{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.mv5 .fa-pull{border-left:5px solid var(--berry);padding:4px 0 4px 16px;margin:18px 0;font-family:var(--display);font-weight:900;font-size:clamp(22px,3vw,27px);line-height:1.2;color:var(--plum)}
+.mv5 .fa-cl{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.mv5 .fa-cl li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-weight:700;color:var(--plum);font-size:16.5px;line-height:1.4}
+.mv5 .fa-cl li:before{content:"\2713";width:26px;height:26px;border-radius:50%;background:var(--butter);display:flex;align-items:center;justify-content:center;font-size:14px}
+.mv5 .fa-x li:before{content:"\2715";background:var(--lilac)}
+.mv5 .fa-fork{display:grid;gap:10px;margin:16px 0}
+.mv5 .fa-fork div{border-radius:18px;padding:14px 16px;font-size:16px;line-height:1.5}
+.mv5 .fa-fork .a{background:#f4eef0;color:#6f5463}
+.mv5 .fa-fork .b{background:#fff4f6;border:2px solid var(--plum);color:var(--plum)}
+.mv5 .fa-fork b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.mv5 .fa-fine{font-size:12.5px!important;color:var(--muted)!important;line-height:1.5!important}
+.mv5 .fa-faq{display:grid;gap:8px;margin:10px 0}
+.mv5 .fa-faq details{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.mv5 .fa-faq summary{font-weight:800;color:var(--plum);cursor:pointer;font-size:16px}
+.mv5 .fa-faq details p{margin:8px 0 0;font-size:15.5px}
+.mv5 .fa-sb{display:none}
+@media (max-width:900px){
+  .mv5 .fa-sb{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1.5px solid var(--line);align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+  .mv5 .fa-sb.on{transform:none}
+  .mv5 .fa-sb b{display:block;font-family:var(--display);font-weight:900;color:var(--plum);font-size:15px;line-height:1.15}
+  .mv5 .fa-sb small{display:block;font-size:12px;color:var(--muted)}
+  .mv5 .fa-sb .btn{min-height:48px;padding:0 18px;white-space:nowrap}
+  .mv5 .fa{padding-bottom:80px}
+}
+</style>
+<div class="mv5"><div class="fa">
+  <div class="fa-ad">Advertisement &middot; from {{ brand }}</div>
+  <article class="wrap">
+    <header class="fa-hero">
+      <p class="kick">Supplements &middot; 4 min read</p>
+      <h1>The big number on the front of a magnesium jar is often <em>not the dose.</em> Here&#39;s why ours is.</h1>
+      <p class="by">From the {{ brand }} team &middot; food supplements for women 45+</p>
+      <div class="fa-img">{{ 'm9-jar.jpg' | file_img_url: '1100x' | img_tag: 'Mëva jar with 180mg magnesium printed on the front' }}</div>
+    </header>
+
+    <p>Next time you&#39;re in the vitamin aisle, pick up two magnesium jars and try to answer one question: <b>how much magnesium will I actually take each day?</b></p>
+    <p>It&#39;s harder than it should be. And it isn&#39;t you.</p>
+
+    <h2>The compound and the mineral aren&#39;t the same number</h2>
+    <p>Magnesium in a supplement is always bound to something else, like citrate. Some labels print the weight of the whole compound. The magnesium inside it is a smaller number, and it&#39;s often only on the back.</p>
+    <div class="fa-lbl"><small>Example label &middot; for illustration only</small><div class="r"><span>Magnesium citrate</span><span>1,000mg</span></div><div class="r"><span>of which magnesium</span><span class="q">much less</span></div><div class="r"><span>Per how many pieces?</span><span class="q">check</span></div></div>
+    <p>Nothing about that is illegal. The full information is usually there if you look. But if you&#39;re tired and you&#39;ve got two minutes in the shop, <b>the big number does the talking.</b></p>
+
+    <p class="fa-pull">So we put the only number that matters on the front: 180mg of magnesium in your two a day.</p>
+
+    <h2>What we did instead</h2>
+    <ul class="fa-cl">
+      <li>90mg magnesium in every gummy, 180mg in your two a day</li>
+      <li>48% of the daily reference intake (NRV), on the front</li>
+      <li>The form named: magnesium citrate</li>
+      <li>Full nutrition table, including the sugar: 1.28g per gummy</li>
+    </ul>
+    {% render 'meva-buybox', bb_id: 'ab1', compact: true %}
+
+    <h2>The second problem: tubs at the back of the cupboard</h2>
+    <p>Most women we know aren&#39;t short of supplements. They&#39;re short of ones they keep taking. Tablets the size of your thumb. Powders you have to mix. After two weeks, the tub quietly moves to the back.</p>
+    <p>A supplement only works if you take it. So {{ brand }} is <b>a soft berry gummy you chew straight from the jar</b>: no water, no mixing, about ten seconds with your morning tea.</p>
+    <div class="fa-img">{{ 'm9-hand.jpg' | file_img_url: '1100x' | img_tag: 'Two Mëva berry gummies in a hand' }}<figcaption>Two a day. Soft, matte, natural berry flavour.</figcaption></div>
+
+    <h2>What magnesium does (and what we won&#39;t say)</h2>
+    <p>In the UK, a supplement can only make health claims that have been scientifically assessed and authorised. For magnesium, those include:</p>
+    <ul class="fa-cl">
+      <li>Contributes to the reduction of tiredness and fatigue</li>
+      <li>Contributes to normal psychological function</li>
+      <li>Contributes to normal functioning of the nervous system</li>
+      <li>Contributes to normal muscle function</li>
+      <li>Contributes to normal energy-yielding metabolism</li>
+    </ul>
+    <p>That&#39;s our whole list. You won&#39;t see us promise anything else, because we can&#39;t back it up.</p>
+
+    <h2>The honest small print</h2>
+    <ul class="fa-cl fa-x">
+      <li>It contains sugar: 2.56g for your two a day. It&#39;s a gummy.</li>
+      <li>Per mg, tablets are usually cheaper. If you&#39;re happy swallowing them daily, that&#39;s fine.</li>
+      <li>It&#39;s our first batch: delivery takes up to 12 business days after 2&ndash;3 days&#39; processing.</li>
+    </ul>
+
+    <h2>Two ways this can go</h2>
+    <div class="fa-fork">
+      <div class="a"><b>Option 1</b>Keep things as they are. The big number stays on the front, the tubs stay in the cupboard.</div>
+      <div class="b"><b>Option 2</b>Try {{ brand }} for 30 days. Finish your first jar. Not for you? Email us within 45 days of delivery and we&#39;ll refund it.</div>
+    </div>
+    <div id="fa-end">{% render 'meva-buybox', bb_id: 'ab2' %}</div>
+
+    <div class="fa-faq">
+      <details><summary>Is there a subscription?</summary><p>No. One-off purchase, nothing renews.</p></details>
+      <details><summary>How many do I take?</summary><p>Adults: two gummies a day, chewed. Do not exceed the stated dose.</p></details>
+      <details><summary>Is it vegan?</summary><p>Yes, it&#39;s set with plant pectin, not gelatine. Suitable for vegetarians and vegans. No declared allergens.</p></details>
+      <details><summary>Can I take it with medication, or if I&#39;m pregnant?</summary><p>Please check with your GP or pharmacist first. Not suitable during pregnancy or breastfeeding unless advised by a healthcare professional.</p></details>
+    </div>
+    <p class="fa-fine">This page is an advertisement from {{ brand }}. Food supplement. Do not exceed the stated dose. Food supplements should not be used as a substitute for a varied diet and a healthy lifestyle. Keep out of reach of children.</p>
+  </article>
+</div>
+<div class="fa-sb" id="fa-sb"><div><b>180mg. On the front.</b><small>{% if a_now <= 1798156799 %}Buy 2, get 1 free &middot; ends 24 Dec{% else %}Free UK delivery on 2+ jars{% endif %}</small></div><a class="btn" href="#fa-end">Try it &rarr;</a></div>
+</div>
+<script>
+(function(){
+  var sb=document.getElementById('fa-sb');if(!sb||!('IntersectionObserver' in window))return;
+  var vis=new Set(),io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});sb.classList.toggle('on',vis.size===0&&window.scrollY>500)});
+  document.querySelectorAll('.mbb').forEach(function(b){io.observe(b)});
+  window.addEventListener('scroll',function(){sb.classList.toggle('on',vis.size===0&&window.scrollY>500)},{passive:true});
+})();
+</script>
+{% schema %}
+{ "name": "Mëva advertorial (funnel)", "settings": [], "presets": [{ "name": "Mëva advertorial (funnel)" }] }
+{% endschema %}

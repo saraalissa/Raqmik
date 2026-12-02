@@ -1,0 +1,124 @@
+{%- comment -%}
+  Mëva listicle v2 (funnel rebuild, 2 Dec 2026). For the "gummies vs pill" ad (G3b).
+  Honest format comparison: tablet, capsule, powder, gummy. Says where gummies LOSE (sugar, price per mg).
+  Compares product types only, never named brands. Labelled as Mëva's own page.
+{%- endcomment -%}
+{%- assign brand = 'Mëva' -%}
+{%- assign l_now = 'now' | date: '%s' | plus: 0 -%}
+<style>
+body:has(.fl) .hnav,body:has(.fl) .mnav{display:none!important}
+.mv5 .fl .wrap{max-width:700px}
+.mv5 .fl-ad{background:var(--plum);color:#f3dbe7;text-align:center;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px}
+.mv5 .fl-hero{padding:clamp(18px,3.5vw,44px) 0 4px}
+.mv5 .fl h1{font-size:clamp(30px,4.8vw,48px);line-height:1.05;letter-spacing:-.03em;margin:10px 0 10px;color:var(--plum)}
+.mv5 .fl h1 em{font-style:normal;color:var(--berry)}
+.mv5 .fl p{font-size:17px;line-height:1.68;color:#4f3543;margin:0 0 12px}
+.mv5 .fl p b{color:var(--plum)}
+.mv5 .fl-it{padding:26px 0;border-top:1.5px solid var(--line);display:grid;gap:10px}
+.mv5 .fl-it .n{display:flex;gap:14px;align-items:baseline}
+.mv5 .fl-it .n b{flex:0 0 auto;font-family:var(--display);font-weight:900;font-size:46px;line-height:.9;color:var(--berry);letter-spacing:-.04em}
+.mv5 .fl-it h2{font-size:clamp(23px,3.2vw,30px);line-height:1.12;margin:0;color:var(--plum)}
+.mv5 .fl-pc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mv5 .fl-pc div{border-radius:16px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:#4f3543}
+.mv5 .fl-pc .p{background:#eef7ef}
+.mv5 .fl-pc .c{background:#fbeef0}
+.mv5 .fl-pc b{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px;color:var(--plum)}
+.mv5 .fl-pc ul{margin:0;padding-left:16px}
+.mv5 .fl-best{background:var(--lilac);border-radius:14px;padding:10px 14px;font-weight:700;color:var(--plum);font-size:15px}
+.mv5 .fl-img{border-radius:22px;overflow:hidden;background:var(--lilac)}
+.mv5 .fl-img img{display:block;width:100%;height:auto}
+.mv5 .fl-chk{background:var(--cream);border-radius:24px;padding:clamp(18px,3vw,28px);display:grid;gap:10px;margin:8px 0}
+.mv5 .fl-chk h2{font-size:clamp(23px,3.2vw,30px);margin:0;color:var(--plum)}
+.mv5 .fl-chk ol{margin:0;padding:0;list-style:none;counter-reset:c;display:grid;gap:10px}
+.mv5 .fl-chk li{counter-increment:c;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:16px;line-height:1.45;color:#4f3543}
+.mv5 .fl-chk li b{color:var(--plum)}
+.mv5 .fl-chk li:before{content:counter(c);width:30px;height:30px;border-radius:50%;background:#fff;color:var(--berry);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:900}
+.mv5 .fl-ours{display:block;margin-top:4px;font-size:13.5px;font-weight:700;color:var(--berry)}
+.mv5 .fl-fine{font-size:12.5px!important;color:var(--muted)!important;line-height:1.5!important}
+.mv5 .fl-faq{display:grid;gap:8px;margin:10px 0}
+.mv5 .fl-faq details{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.mv5 .fl-faq summary{font-weight:800;color:var(--plum);cursor:pointer;font-size:16px}
+.mv5 .fl-faq details p{margin:8px 0 0;font-size:15.5px}
+@media (max-width:520px){.mv5 .fl-pc{grid-template-columns:1fr}}
+.mv5 .fl-sb{display:none}
+@media (max-width:900px){
+  .mv5 .fl-sb{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1.5px solid var(--line);align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .25s}
+  .mv5 .fl-sb.on{transform:none}
+  .mv5 .fl-sb b{display:block;font-family:var(--display);font-weight:900;color:var(--plum);font-size:15px;line-height:1.15}
+  .mv5 .fl-sb small{display:block;font-size:12px;color:var(--muted)}
+  .mv5 .fl-sb .btn{min-height:48px;padding:0 18px;white-space:nowrap}
+  .mv5 .fl{padding-bottom:80px}
+}
+</style>
+<div class="mv5"><div class="fl">
+  <div class="fl-ad">Advertisement &middot; from {{ brand }}</div>
+  <div class="wrap">
+    <header class="fl-hero">
+      <p class="kick">Magnesium &middot; 3 min read</p>
+      <h1>Tablet, capsule, powder or gummy? <em>4 ways to take magnesium, honestly compared.</em></h1>
+      <p>We make a gummy, so we&#39;re not neutral. But every format has a catch, including ours. Here&#39;s the fair version, so you can pick the one you&#39;ll <b>actually keep taking.</b></p>
+      <div class="fl-img">{{ 'meva-g3-06b.jpg' | file_img_url: '1100x' | img_tag: 'A pile of tablets next to a jar of Mëva gummies' }}</div>
+    </header>
+
+    <article class="fl-it">
+      <div class="n"><b>1</b><h2>Tablets</h2></div>
+      <div class="fl-pc"><div class="p"><b>Good</b><ul><li>Usually the cheapest per mg</li><li>No sugar</li><li>Easy to find on the high street</li></ul></div><div class="c"><b>The catch</b><ul><li>Often large and need water</li><li>Easy to stop taking if you dislike swallowing them</li></ul></div></div>
+      <p class="fl-best">Best for: anyone who swallows tablets happily, every day.</p>
+    </article>
+
+    <article class="fl-it">
+      <div class="n"><b>2</b><h2>Capsules</h2></div>
+      <div class="fl-pc"><div class="p"><b>Good</b><ul><li>Smaller than many tablets</li><li>Usually no sugar</li></ul></div><div class="c"><b>The catch</b><ul><li>The daily serving is often 2&ndash;4 capsules</li><li>Still need water</li></ul></div></div>
+      <p class="fl-best">Best for: people who are fine with pills but not big ones.</p>
+      {% render 'meva-buybox', bb_id: 'lb0', compact: true %}
+    </article>
+
+    <article class="fl-it">
+      <div class="n"><b>3</b><h2>Powders</h2></div>
+      <div class="fl-pc"><div class="p"><b>Good</b><ul><li>Flexible dose</li><li>Can be mixed into a drink</li></ul></div><div class="c"><b>The catch</b><ul><li>Mixing every day is one more job</li><li>Taste varies a lot</li><li>Easy to forget once the tub moves to the back</li></ul></div></div>
+      <p class="fl-best">Best for: people with a fixed drink routine, like a morning smoothie.</p>
+    </article>
+
+    <article class="fl-it">
+      <div class="n"><b>4</b><h2>Gummies</h2></div>
+      <div class="fl-pc"><div class="p"><b>Good</b><ul><li>No water, no mixing: chew and done</li><li>Tastes like a treat, so it&#39;s easy to keep up</li></ul></div><div class="c"><b>The catch</b><ul><li>They contain sugar</li><li>Usually dearer per mg than tablets</li><li>Some labels headline the compound weight, not the magnesium</li></ul></div></div>
+      <p class="fl-best">Best for: women who&#39;ve given up on tablets and want a routine they&#39;ll stick to.</p>
+      <div class="fl-img">{{ 'm9-hand.jpg' | file_img_url: '1100x' | img_tag: 'Two soft matte berry gummies in a hand' }}</div>
+    </article>
+
+    <section class="fl-chk">
+      <h2>If you go for a gummy, check these 3 things</h2>
+      <ol>
+        <li><span><b>The magnesium itself, per day.</b> Not the weight of the compound. Look for &ldquo;magnesium&rdquo; in mg and the % NRV.<span class="fl-ours">Ours: 180mg in 2 gummies, 48% NRV, printed on the front.</span></span></li>
+        <li><span><b>The sugar per day.</b> It&#39;s a gummy, so there will be some. You should be told how much.<span class="fl-ours">Ours: 2.56g for your two a day (12 kcal).</span></span></li>
+        <li><span><b>What happens if it isn&#39;t for you.</b> Some refunds only cover unopened jars.<span class="fl-ours">Ours: finish your first jar; not for you, we&#39;ll refund it.</span></span></li>
+      </ol>
+    </section>
+
+    <section class="fl-it">
+      <h2>Why we made {{ brand }} a gummy</h2>
+      <p>Because a supplement only works if you take it. {{ brand }} is two soft, matte berry gummies a day with <b>180mg magnesium, printed on the front.</b> Magnesium contributes to the reduction of tiredness and fatigue and to normal muscle function. Vegan, no declared allergens, one-off purchase, nothing renews.</p>
+      <div id="fl-end">{% render 'meva-buybox', bb_id: 'lb1' %}</div>
+    </section>
+
+    <div class="fl-faq">
+      <details><summary>When will it arrive?</summary><p>First batch: processing takes 2&ndash;3 business days, then Royal Mail Tracked delivery takes up to 12 business days.</p></details>
+      <details><summary>How many do I take?</summary><p>Adults: two gummies a day, chewed. Do not exceed the stated dose.</p></details>
+      <details><summary>Can I take it with medication, or if I&#39;m pregnant?</summary><p>Please check with your GP or pharmacist first. Not suitable during pregnancy or breastfeeding unless advised by a healthcare professional.</p></details>
+    </div>
+    <p class="fl-fine">This page is an advertisement from {{ brand }}. It compares types of product, not named brands. Food supplement. Do not exceed the stated dose. Food supplements should not be used as a substitute for a varied diet and a healthy lifestyle.</p>
+  </div>
+</div>
+<div class="fl-sb" id="fl-sb"><div><b>180mg. On the front.</b><small>{% if l_now <= 1798156799 %}Buy 2, get 1 free &middot; ends 24 Dec{% else %}Free UK delivery on 2+ jars{% endif %}</small></div><a class="btn" href="#fl-end">See packs &rarr;</a></div>
+</div>
+<script>
+(function(){
+  var sb=document.getElementById('fl-sb');if(!sb||!('IntersectionObserver' in window))return;
+  var vis=new Set(),io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});sb.classList.toggle('on',vis.size===0&&window.scrollY>500)});
+  document.querySelectorAll('.mbb').forEach(function(b){io.observe(b)});
+  window.addEventListener('scroll',function(){sb.classList.toggle('on',vis.size===0&&window.scrollY>500)},{passive:true});
+})();
+</script>
+{% schema %}
+{ "name": "Mëva listicle v2 (funnel)", "settings": [], "presets": [{ "name": "Mëva listicle v2 (funnel)" }] }
+{% endschema %}
