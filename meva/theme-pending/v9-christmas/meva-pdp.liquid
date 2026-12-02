@@ -271,7 +271,7 @@ html.mv-joined .mv5 .qj{display:none}
 .arrows{opacity:0;transition:opacity .2s}#mv-stage:hover .arrows,.arrows:focus-within{opacity:1}@media (hover:none){.arrows{display:none!important}}
 .mv5 #mv-thumbs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 6);overflow-x:auto;scrollbar-width:none}
 .mv5 #mv-thumbs::-webkit-scrollbar{display:none}
-@media (min-width:901px){.mv5 .gal #mv-thumbs{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr;overflow:visible}}
+@media (min-width:901px){.mv5 .gal{grid-template-columns:1fr!important;width:100%;max-width:min(100%,calc((100vh - 190px) / 1.4));margin-left:auto;margin-right:auto}.mv5 .gal .stage{grid-column:1!important;grid-row:1!important}.mv5 .gal #mv-thumbs{grid-column:1!important;grid-row:2!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(5,1fr)!important;gap:8px;overflow:visible}}
 .mv5 #mv-stage .slide img{width:100%;height:100%;object-fit:cover}
 @media (max-width:860px){.mv5 .mvinner .qgrid,.mv5 .mvwont .wgrid,.mv5 .mvclubsec .wrap{grid-template-columns:1fr}}
 .mv5 .jact{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--berry,#8e2a5a);margin-top:2px}.mv5 .jfeat{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 0}.mv5 .jfeat span{background:#fff;border:1px solid rgba(61,15,39,.14);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:#3d0f27}</style>
