@@ -676,7 +676,7 @@ var h1=root.querySelector('.hero h1');if(h1&&!red)h1.classList.add('mvh');
 /* seal */
 var hb=root.querySelector('.hero.hb');
 if(hb{% unless bfx_on %}&&false{% endunless %}){var s=document.createElement('div');s.className='mvseal';s.setAttribute('aria-hidden','true');
-s.innerHTML='<svg viewBox="0 0 128 128"><defs><path id="mvsp" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#mvsp">CHRISTMAS OFFER · BUY 2 GET 1 FREE · ENDS 24 DEC · </textPath></text></svg><b>+1</b>';
+s.innerHTML='<svg viewBox="0 0 128 128"><defs><path id="mvsp" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#mvsp" textLength="304" lengthAdjust="spacingAndGlyphs">CHRISTMAS OFFER · BUY 2 GET 1 FREE · ENDS 24 DEC · </textPath></text></svg><b>+1</b>';
 (window.innerWidth<860?hb.querySelector('.hbimg'):hb).appendChild(s);}
 /* marquee */
 var anchor=root.querySelector('.offer');
