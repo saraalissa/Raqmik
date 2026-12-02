@@ -396,7 +396,7 @@ html.mv-joined .mv5 .qj{display:none}
             assign ld = 'eager'
           endif
         -%}
-        <div class="slide"{% if forloop.first %} data-on{% endif %}>{{ m | image_url: width: 1254 | image_tag: alt: m.alt, loading: ld, sizes: '(max-width: 900px) 100vw, 55vw', widths: '600, 900, 1254' }}</div>
+        <div class="slide"{% if forloop.first %} data-on{% endif %}>{{ m | image_url: width: 1254 | image_tag: alt: m.alt, loading: ld, sizes: '(max-width: 900px) 100vw, 55vw', widths: '600, 900, 1254' }}{%- if forloop.first and bfx_on -%}{% render 'meva-xmas-seal' %}{%- endif -%}</div>
         {%- if forloop.first %}
         <div class="slide dose"><img src="{{ 'meva-ad-A4-feed.jpg' | file_img_url: '1080x' }}" alt="A hand holding a jar of Mëva with the dose circled in red: 180mg magnesium, 2 a day" loading="lazy" width="1080" height="1350"></div>
         {%- endif -%}
