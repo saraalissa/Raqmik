@@ -17,11 +17,14 @@
   assign p = all_products[section.settings.product_handle]
   assign v1 = p.variants.first
   assign v3 = p.variants.first
+  assign v5 = nil
   for v in p.variants
-    if v.title contains '3'
+    if v.title == '3 jars'
       assign v3 = v
-    elsif v.title contains '1'
+    elsif v.title == '1 jar'
       assign v1 = v
+    elsif v.title == '5 jars'
+      assign v5 = v
     endif
   endfor
   assign bf_now = 'now' | date: '%s' | plus: 0
@@ -176,6 +179,48 @@
       .then(function(){window.location.reload();})
       .catch(function(){b.disabled=false;b.textContent='Switch';});
   });
+})();
+</script>
+
+
+<div class="mvoffer-note" id="mv-offer-note" hidden role="status"></div>
+<style>.mvoffer-note{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:60;max-width:min(560px,calc(100% - 32px));background:radial-gradient(130% 150% at 100% 0,#8a1538,#4a0c26 55%,#1d0a12);color:#fff;border:1.5px solid rgba(243,201,107,.6);border-radius:16px;padding:12px 16px;font-weight:700;font-size:14.5px;line-height:1.4;box-shadow:0 14px 30px rgba(40,6,20,.3)}.mvoffer-note b{color:#f3c96b}.mv5.mv-norm .ct{opacity:.35;pointer-events:none}</style>
+<script>
+/* Christmas / pack offer in the basket (v10): if single jars are added one by one, switch them to the pack
+   whenever the pack costs the same or less (so the customer always gets the free jars). Never raises the price. */
+(function(){
+  var V1={{ v1.id | json }},V3={{ v3.id | json }},V5={{ v5.id | default: 0 | json }};
+  var P1={{ v1.price | json }},P3={{ v3.price | json }},P5={{ v5.price | default: 0 | json }};
+  var PROP={'Pre-order':'Processing 2-3 business days, shipping up to 12 business days'};
+  var L3={{ lbl2 | json }},L5={{ lbl3 | json }};
+  var root=document.querySelector('.mv5 .ct');
+  function note(){var n=null;try{n=sessionStorage.getItem('mv_offer_note');sessionStorage.removeItem('mv_offer_note')}catch(e){}
+    if(!n)return;var el=document.getElementById('mv-offer-note');el.innerHTML=n;el.hidden=false;setTimeout(function(){el.hidden=true},6500);}
+  note();
+  if(!V1||!V3)return;
+  fetch('/cart.js').then(function(r){return r.json()}).then(function(c){
+    var q=0,t=0;c.items.forEach(function(i){if(i.variant_id===V1)q+=i.quantity;if(i.variant_id===V3)t+=i.quantity;});
+    if(q<2&&!(q>=1&&t>=1))return;
+    var q0=q,t0=t,f=0,t3=t;
+    // 3-pack + 1 single -> 5-pack, when it costs no more
+    while(V5&&P5&&t3>=1&&q>=1&&P5<=P3+P1){t3--;q--;f++;}
+    // 4-5 singles -> 5-pack, when cheaper or equal
+    while(V5&&P5&&q>=4&&P5<=P1*Math.min(q,5)){q=Math.max(0,q-5);f++;}
+    // 2-3 singles -> 3-pack, when cheaper or equal
+    var add3=0;if(q>=2&&P3<=P1*q){add3=1;q=0;}
+    t3+=add3;
+    if(q===q0&&t3===t0&&f===0)return;
+    if(root)root.closest('.mv5').classList.add('mv-norm');
+    var up={};up[V1]=q;if(t3<t0)up[V3]=t3;
+    var adds=[];if(t3>t0)adds.push({id:V3,quantity:t3-t0,properties:PROP});if(f>0)adds.push({id:V5,quantity:f,properties:PROP});
+    fetch('/cart/update.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({updates:up})})
+      .then(function(){return adds.length?fetch('/cart/add.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:adds})}):null})
+      .then(function(){
+        var what=f>0?(L5+': 5 jars for '+(P5/100).toLocaleString('en-GB',{style:'currency',currency:'GBP'})):(L3+': 3 jars for '+(P3/100).toLocaleString('en-GB',{style:'currency',currency:'GBP'}));
+        try{sessionStorage.setItem('mv_offer_note','<b>Offer applied.</b> We switched your jars to '+what+'. Same price or less, more jars.')}catch(e){}
+        window.location.reload();})
+      .catch(function(){if(root)root.closest('.mv5').classList.remove('mv-norm');});
+  }).catch(function(){});
 })();
 </script>
 

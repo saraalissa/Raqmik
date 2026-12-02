@@ -61,3 +61,4 @@ Waitlist orders are counted separately (free traffic).
 - 1 Dec 00:02 UTC: live theme is v8; the automatic switch worked (labels "Pack of 3/5", announcement "Free UK delivery on 2+ jars…", no Black Friday wording). Price rise NOT applied: the Shopify connector was logged in to another store ("Mahsa", c0igvv-4h) so the UK price list was not reachable. 3 jars still £49.98, 5 jars £74.97. Needs Sara to reconnect the connector to Mëva (s3pbqe-0x), or to change the prices in Shopify admin.
 
 - 2 Dec: v9 published by Sara. Base variant prices set equal to UK price list (24.99/39.98/49.98/74.97). v10 (146637422651) = v9 + PDP "3-jar pack" per-day fix (pd3 -> pd2, £0.56). FOUNDING20 deactivated.
+- 2 Dec: v10 basket fix: single jars auto-switch to packs when the pack costs the same or less (2-3 singles -> 3-jar, 4-5 -> 5-jar, 3-pack+1 -> 5-jar); tested 5 scenarios on v10 preview.
