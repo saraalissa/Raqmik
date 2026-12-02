@@ -62,3 +62,4 @@ Waitlist orders are counted separately (free traffic).
 
 - 2 Dec: v9 published by Sara. Base variant prices set equal to UK price list (24.99/39.98/49.98/74.97). v10 (146637422651) = v9 + PDP "3-jar pack" per-day fix (pd3 -> pd2, £0.56). FOUNDING20 deactivated.
 - 2 Dec: v10 basket fix: single jars auto-switch to packs when the pack costs the same or less (2-3 singles -> 3-jar, 4-5 -> 5-jar, 3-pack+1 -> 5-jar); tested 5 scenarios on v10 preview.
+- 2 Dec: v11 (146639126587) basket +/− step along the ladder 1→3→5→5+1→5+3; tested on preview.

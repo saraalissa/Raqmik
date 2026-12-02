@@ -122,7 +122,7 @@
         <span>{{ item.final_line_price | money }}{% if line_save > 0 %}<s>{{ ref | money }}</s>{% endif %}</span>
         
         <div class="ctl">
-          <div class="qty" aria-label="Quantity">
+          <div class="qty" aria-label="Quantity" data-v="{{ item.variant_id }}" data-q="{{ item.quantity }}" data-line="{{ forloop.index }}">
             <a href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity={{ item.quantity | minus: 1 }}" aria-label="Remove one">−</a>
             <b>{{ item.quantity }}</b>
             <a href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity={{ item.quantity | plus: 1 }}" aria-label="Add one">+</a>
@@ -182,6 +182,26 @@
 })();
 </script>
 
+
+<script>
+/* +/− in the basket move one step along the pack ladder (v11):
+   1 jar ⇄ 3 jars (Buy 2 Get 1) ⇄ 5 jars (Buy 3 Get 2) ⇄ 5 + 1 … */
+(function(){
+  var V1={{ v1.id | json }},V3={{ v3.id | json }},V5={{ v5.id | default: 0 | json }};
+  var PROP={'Pre-order':'Processing 2-3 business days, shipping up to 12 business days'};
+  function post(u,b){return fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});}
+  document.querySelectorAll('.mv5 .qty[data-v]').forEach(function(box){
+    var v=+box.dataset.v,q=+box.dataset.q,line=+box.dataset.line;
+    var minus=box.querySelector('a[aria-label="Remove one"]'),plus=box.querySelector('a[aria-label="Add one"]');
+    function busy(){box.closest('.mv5').classList.add('mv-norm');}
+    if(plus&&(v===V3||v===V5)&&q===1){plus.addEventListener('click',function(e){e.preventDefault();busy();
+      post('/cart/add.js',{items:[{id:V1,quantity:1,properties:PROP}]}).then(function(){location.reload();});});}
+    if(minus&&q===1&&(v===V5||v===V3)){minus.addEventListener('click',function(e){e.preventDefault();busy();
+      var to=(v===V5)?V3:V1;
+      post('/cart/change.js',{line:line,quantity:0}).then(function(){return post('/cart/add.js',{items:[{id:to,quantity:1,properties:PROP}]});}).then(function(){location.reload();});});}
+  });
+})();
+</script>
 
 <div class="mvoffer-note" id="mv-offer-note" hidden role="status"></div>
 <style>.mvoffer-note{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:60;max-width:min(560px,calc(100% - 32px));background:radial-gradient(130% 150% at 100% 0,#8a1538,#4a0c26 55%,#1d0a12);color:#fff;border:1.5px solid rgba(243,201,107,.6);border-radius:16px;padding:12px 16px;font-weight:700;font-size:14.5px;line-height:1.4;box-shadow:0 14px 30px rgba(40,6,20,.3)}.mvoffer-note b{color:#f3c96b}.mv5.mv-norm .ct{opacity:.35;pointer-events:none}</style>
