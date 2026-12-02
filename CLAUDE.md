@@ -16,8 +16,10 @@
 - Do NOT default to elderly / fully silver-haired / grandmother-looking women. Grey streaks are fine; "old lady" is not.
 - In every prompt: state an age of 45–52 unless a specific older age is asked for, and describe energetic, fashionable styling.
 
-## Image generation tool — Sara's instruction (updated 24 Nov)
-- Do NOT use Soul (`soul_2`) any more (Sara, 24 Nov: "ما تستخدم سول").
+## Image generation tool — Sara's instruction (updated 2 Dec)
+- 2 Dec: Soul (`soul_2`) is ALLOWED again, for images whose people look too AI — regenerate them with Soul so the models look like real women (then put the real jar in with a gpt_image_2_6 edit).
+- 2 Dec: when updating existing site photos to the real product, replace ONLY the jar and the gummies; keep everything else in the photo (person, scene, light, framing) identical. Method: gpt_image_2_6 edit with the original photo as image 1 + real-jar ref + real-gummy ref, prompt "keep image 1 exactly, change only the jar".
+- (Old, 24 Nov, superseded: "Do NOT use Soul".)
 - Generate images in Higgsfield with `gpt_image_2_6`. Whenever the jar appears, pass the label master 46327c51 AND Sara's real-gummy and real-jar photos as references; describe the MATTE bell-shaped raspberry-pink gummies in the prompt.
 - Still check label text, jar shape and the matte gummy finish at full size before showing Sara.
 
