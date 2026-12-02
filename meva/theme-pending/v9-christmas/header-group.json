@@ -1,0 +1,18 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "meva_header": {
+      "type": "meva-header",
+      "settings": {
+        "brand_name": "Mëva",
+        "waitlist_mode": false,
+        "announcement": "Christmas offer: buy 2, get 1 free, until Wed 24 Dec | Free UK delivery on 2+ jars | First-jar guarantee | Vegan & gelatine-free",
+        "product_handle": "meva-magnesium-gummies"
+      }
+    }
+  },
+  "order": [
+    "meva_header"
+  ]
+}
