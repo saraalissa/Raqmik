@@ -50,7 +50,7 @@ Once you know the color comes from the same dye, the real differences between br
 
 MAHSA's pH balm, [SHADE NAME], answers those four questions the way I would want them answered.
 
-**Comfort first.** [TEST NOTE — fill only after samples are tested on women over 50, e.g. "In our own test with [N] women over 50, [result]." Remove this paragraph's claim if not tested.] *(Full formula: [FULL INCI].)*
+**Comfort first.** This is a glossy balm that happens to give color. Its base is mineral oil, a staple of classic lip balms, blended with light, silky emollients (octyldodecanol, C12-15 alkyl benzoate and ethylhexyl isopalmitate) and set into a clear stick. On your lips it forms a soft, cushiony layer that helps hold in the moisture your lips already have, so they feel smooth and comfortable. It doesn't contain water-loving ingredients like hyaluronic acid, and we won't pretend it does. *(Full ingredient list: [FULL INCI — insert final list].)*
 
 **Every ingredient, published.** Our full INCI list is on our product page, not summarized into three attractive names. Red 27 / CI 45410 is on it, named openly. If you have reacted to Red 27 in other pink lip products, please skip this one. We'd rather lose the sale.
 
