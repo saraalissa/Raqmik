@@ -6,7 +6,14 @@ Link: https://trymeva.co/products/meva-magnesium-gummies?variant=44895609290811#
 
 Rules: GB-authorised magnesium claims only. Don't say the jars arrive before Christmas. No month or delivery date in the ad. No fake urgency: the end date is real.
 
-## Images (1080×1350 feed, 1080×1920 story)
+## Images v2 (2 Dec, after Sara: "more beautiful, more fun") — USE THESE
+Photos: Higgsfield gpt_image_2_6 with the product master 46327c51 as reference; gummies checked at full size, glossy, no sugar.
+- `v2/A-jar-luxe-1080x1350.jpg`: jar with a red bow, "Buy 2, get 1 free" → copy A
+- `v2/B-woman-laugh-1080x1350.jpg`: woman (48) laughing, "This one's for you." → copy B
+- `v2/C-unboxing-1080x1350.jpg`: woman (50) unwrapping, "Unwrap 3. Pay for 2." → copy C
+(Rejected: the 3-jar gift photo, because the label was missing the dose lines.)
+
+## Images v1 (replaced)
 1. `xmas-winner-feed-1080x1350.jpg`: the 1.4 winner photo + Christmas "3 FOR 2" block (MAIN)
 2. `xmas-winner-story-1080x1920.jpg`: story/reels placement of 1
 3. `xmas-gummies-vs-pill-1080x1350.jpg`: G3b "no water needed" + Christmas strip (new test)

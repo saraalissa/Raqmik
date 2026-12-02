@@ -1,0 +1,23 @@
+{%- comment -%} Buy block that replaced the waitlist form on the listicle / advertorial pages (v9). {%- endcomment -%}
+{%- liquid
+  assign sc_p = all_products['meva-magnesium-gummies']
+  for v in sc_p.variants
+    if v.title == '3 jars'
+      assign sc_v3 = v
+    elsif v.title == '1 jar'
+      assign sc_v1 = v
+    endif
+  endfor
+  assign sc_now = 'now' | date: '%s' | plus: 0
+-%}
+<div class="mvshop{% if compact %} c{% endif %}">
+  {%- unless compact -%}<p class="mvshop-k">{% if sc_now <= 1798156799 %}Christmas offer &middot; until Wed 24 Dec{% else %}Our best value pack{% endif %}</p>{%- endunless -%}
+  <a class="btn mvshop-b" href="{{ sc_p.url }}?variant={{ sc_v3.id }}#packs">{% if sc_now <= 1798156799 %}Buy 2, get 1 free &middot; {{ sc_v3.price | money }}{% else %}Shop {{ sc_p.title | split: ' ' | first }} &middot; 3 jars {{ sc_v3.price | money }}{% endif %} &rarr;</a>
+  <p class="mvshop-s">Free UK delivery on 2+ jars &middot; First-jar guarantee &middot; No subscription{% unless compact %}<br>Or try 1 jar for {{ sc_v1.price | money }}{% endunless %}</p>
+</div>
+<style>
+.mvshop{display:grid;gap:8px;margin:14px 0 6px;text-align:center}
+.mvshop-k{margin:0;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--berry,#8e2a5a)}
+.mvshop .mvshop-b{display:flex;width:100%;min-height:58px;font-size:17px;justify-content:center;align-items:center}
+.mvshop-s{margin:0;font-size:13px;color:var(--muted,#7a5a6a);font-weight:600;line-height:1.5}
+</style>

@@ -1,4 +1,7 @@
-{%- comment -%} Christmas offer strip (v9). Shows until Wed 24 Dec 2026 23:59 UK; the meva-bf script also hides .bfstage after that. {%- endcomment -%}
+{%- comment -%}
+  Christmas offer banner (v9). Shows until Wed 24 Dec 2026 23:59 UK; the meva-bf script also hides it after that.
+  Usage: {% render 'meva-xmas-strip' %} (compact strip) or {% render 'meva-xmas-strip', big: true %} (home / landing card).
+{%- endcomment -%}
 {%- liquid
   assign xs_now = 'now' | date: '%s' | plus: 0
   assign xs_p = all_products['meva-magnesium-gummies']
@@ -11,9 +14,22 @@
   endfor
 -%}
 {%- if xs_now <= 1798156799 and xs_v3 -%}
-<a class="bfstage xmstrip" href="{{ xs_p.url }}?variant={{ xs_v3.id }}#packs" style="display:flex;margin:12px auto;max-width:680px;width:calc(100% - 32px);align-items:center;gap:10px;color:#fff;border-radius:14px;padding:10px 12px;text-decoration:none;box-sizing:border-box">
-  <span style="font-family:var(--display,'Inter Tight',Arial,sans-serif);font-weight:900;font-size:13px;line-height:.95;letter-spacing:-.02em;text-transform:uppercase;border-right:1.5px dashed;padding-right:10px">Christmas<br>offer</span>
-  <span style="display:flex;flex-direction:column;min-width:0;flex:1"><b style="font-size:14.5px;line-height:1.15;color:#fff">Buy 2, get 1 free + free UK delivery</b><small style="font-size:11.5px;color:rgba(255,255,255,.82)">3 jars {{ xs_v3.price | money }}{% if xs_v5 %} &middot; 5 jars {{ xs_v5.price | money }}{% endif %} &middot; until Wed 24 Dec</small></span>
-  <span style="font-size:11px;font-weight:800;border-radius:999px;padding:4px 9px;white-space:nowrap">Ends in <b data-bfend>&hellip;</b></span>
+{%- if big -%}
+<a class="xmb" href="{{ xs_p.url }}?variant={{ xs_v3.id }}#packs">
+  <span class="xmb-img"><img src="{{ 'meva-xmas-jar.png' | file_img_url: '700x' }}" alt="Jar of Mëva tied with a red Christmas bow" width="700" height="875" loading="eager"></span>
+  <span class="xmb-txt">
+    <em>The Mëva Christmas offer</em>
+    <strong>Buy 2,<br>get 1 <i>free</i></strong>
+    <small>3 jars {{ xs_v3.price | money }}{% if xs_v5 %} &middot; 5 jars {{ xs_v5.price | money }}{% endif %}<br>Free UK delivery &middot; until Wed 24 Dec</small>
+    <span class="xmb-cta">Shop the offer &rarr;</span>
+  </span>
+  <span class="xmb-tag">&#10052;&#xFE0E; Ends in <b data-bfend>&hellip;</b></span>
 </a>
+{%- else -%}
+<a class="xms" href="{{ xs_p.url }}?variant={{ xs_v3.id }}#packs">
+  <img src="{{ 'meva-xmas-jar.png' | file_img_url: '200x' }}" alt="" width="200" height="250" loading="lazy">
+  <span class="xms-t"><em>Christmas offer</em><strong>Buy 2, get 1 <i>free</i></strong><small>3 jars {{ xs_v3.price | money }} &middot; free delivery &middot; until 24 Dec</small></span>
+  <span class="xms-c">Ends in<b data-bfend>&hellip;</b></span>
+</a>
+{%- endif -%}
 {%- endif -%}

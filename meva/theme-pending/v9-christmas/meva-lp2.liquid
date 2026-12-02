@@ -141,7 +141,7 @@ body:has(.lpx) .hnav{display:none!important}
 <div class="mv5 lpx">
   <a class="lpx-top" href="{{ cta_url }}">{%- if wl -%}Launching soon <span>·</span> <b>Founding 500: 20% off</b>{%- else -%}Free UK delivery on 2+ jars <span>·</span> <b>First-jar guarantee</b>{%- endif -%}</a>
 
-  {%- if xm_on -%}{% render 'meva-xmas-strip' %}{%- endif -%}
+  {%- if xm_on -%}<div class="wrap" style="padding-top:14px">{% render 'meva-xmas-strip', big: true %}</div>{%- endif -%}
   <section class="lpx-hero"><div class="wrap">
     <div>
       <p class="kick">Real talk, babe</p>
