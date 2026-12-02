@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "lp": {
+      "type": "meva-lp2",
+      "settings": {
+        "product_handle": "meva-magnesium-gummies",
+        "jar_count": 30,
+        "guarantee_days": "30",
+        "waitlist_mode": false,
+        "hero_image": "shopify://shop_images/meva-smile.jpg",
+        "r1_image": "shopify://shop_images/meva-spot-floor.jpg",
+        "r2_image": "shopify://shop_images/meva-cheeky.jpg",
+        "r3_image": "shopify://shop_images/meva-spot-garden.jpg",
+        "r4_image": "shopify://shop_images/meva-spot-car.jpg",
+        "r5_image": "shopify://shop_images/m9-macro.jpg",
+        "r6_image": "shopify://shop_images/meva-spot-salon.jpg",
+        "r7_image": "shopify://shop_images/meva-cool.jpg"
+      }
+    }
+  },
+  "order": [
+    "lp"
+  ]
+}

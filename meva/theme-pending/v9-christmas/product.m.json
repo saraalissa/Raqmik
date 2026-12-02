@@ -1,0 +1,41 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "meva": {
+      "type": "meva-pdp",
+      "settings": {
+        "product_handle": "meva-magnesium-gummies",
+        "waitlist_mode": false,
+        "jar_count": 30,
+        "guarantee_days": "30",
+        "hero_image": "shopify://shop_images/m9-hero.jpg",
+        "jar_image": "shopify://shop_images/m9-jar.jpg",
+        "macro_image": "shopify://shop_images/m9-macro.jpg",
+        "moment1_image": "shopify://shop_images/m9-kettle.jpg",
+        "moment2_image": "shopify://shop_images/m9-hand.jpg",
+        "moment3_image": "shopify://shop_images/m9-friends.jpg",
+        "closing_image": "shopify://shop_images/m9-walk.jpg",
+        "desk_image": "shopify://shop_images/m9-desk.jpg",
+        "bag_image": "shopify://shop_images/m9-bag.jpg",
+        "smile_image": "shopify://shop_images/meva-smile.jpg",
+        "club_image": "shopify://shop_images/meva-honest.jpg",
+        "rit_image": "shopify://shop_images/meva-cheeky.jpg",
+        "spot1_image": "shopify://shop_images/meva-spot-car.jpg",
+        "spot2_image": "shopify://shop_images/meva-spot-floor.jpg",
+        "spot3_image": "shopify://shop_images/meva-spot-salon.jpg",
+        "spot4_image": "shopify://shop_images/meva-spot-garden.jpg"
+      }
+    }
+  },
+  "order": [
+    "meva"
+  ]
+}

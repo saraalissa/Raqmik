@@ -13,6 +13,7 @@
 .bfhero .bfc b{font-weight:900}
 @media (min-width:700px){.bfhero .bft{font-size:30px}.bfhero .bfm strong{font-size:22px!important}.bfhero .bfj img{width:38px!important}.bfhero .bfj img:nth-child(2){width:46px!important}}
 .mv5 .bfonly{display:none!important}
+</style>{%- assign xbf_now = 'now' | date: '%s' | plus: 0 -%}{%- if xbf_now <= 1798156799 -%}<style>
 /* Christmas look (v9) */
 .bfhero.bfnow,.bfstage{background:radial-gradient(130% 150% at 100% 0,#8a1538 0,#4a0c26 45%,#1d0a12 100%)!important;border:1.5px solid rgba(243,201,107,.55)!important}
 .bfstage{position:relative}
@@ -26,7 +27,11 @@
 .bfhero.bfnow .bfc:before{content:"\2744\FE0E  "}
 .bfstage>span:first-child{color:#f3c96b;border-right-color:rgba(243,201,107,.6)!important}
 
-</style>
+/* announcement bar: berry red with snow, gold snowflakes between messages */
+.mv5-head .ann{background:radial-gradient(circle,rgba(255,255,255,.5) 0 1px,transparent 1.6px) 0 0/22px 22px,radial-gradient(circle,rgba(255,255,255,.3) 0 .8px,transparent 1.3px) 11px 9px/22px 22px,linear-gradient(90deg,#4a0c26,#8a1538 50%,#4a0c26)!important}
+.mv5-head .ann .it::after{content:"\2744\FE0E"!important;color:#f3c96b!important;font-size:12px!important}
+.mv5-head{border-bottom:2px solid rgba(243,201,107,.6)}
+</style>{%- endif -%}
 <script>(function(){var E=Date.UTC(2026,11,24,23,59,59);function f(ms){var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return d>0?d+'d '+h+'h':h+'h '+m+'m';}
 function t(){var n=Date.now();if(n>E){document.querySelectorAll('.bfhero.bfnow,.mvlaunch,[data-bfline],.bfstage').forEach(function(e){e.style.display='none'});return;}document.querySelectorAll('[data-bfend]').forEach(function(e){e.textContent=f(E-n)});}
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',t)}else{t()}setInterval(t,60000);})();</script>
