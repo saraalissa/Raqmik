@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fff;font-family:Inter,sans-serif;padding:20px}.mhw__title,.mhw__txt h3{font-family:'Cormorant Garamond',serif;font-weight:600}.mhw__txt h3{font-size:26px!important}
+.ph{position:absolute;inset:0;border-radius:100px 100px 22px 22px;display:grid;place-items:center;text-align:center;font-size:13px;color:#8a7b80;background:repeating-linear-gradient(45deg,#efe2dc 0 10px,#f6ece7 10px 20px)}
+.prod{box-sizing:border-box;clip-path:inset(0 0 0 0 round 100px 100px 22px 22px);background:radial-gradient(circle at 50% 40%,#fff 0,#f3e6cf 100%)!important;object-fit:contain!important;padding:14px 0}</style></head><body>
+<section class="mhw" style="--mhw-bg:#F7EDE8;--mhw-ink:#3E2230;--mhw-accent:#B08636">
+<div class="mhw__head"><p class="mhw__kick">How it works</p><h2 class="mhw__title">Three swipes. Zero shade-matching.</h2></div>
+<ol class="mhw__steps">
+<li class="mhw__step"><div class="mhw__pic"><img class="prod" src="../comparison/mahsa-product.png"><span class="mhw__num">1</span></div><div class="mhw__txt"><h3>Swipe it on</h3><p>Clear in the tube. Glides on like your favorite balm, no mirror needed.</p></div></li>
+<li class="mhw__step"><div class="mhw__pic"><div class="ph">Higgsfield photo:<br>lips close-up</div><span class="mhw__num">2</span></div><div class="mhw__txt"><h3>Watch it blush</h3><p>As it meets your lips, it turns a soft, sheer pink.</p></div></li>
+<li class="mhw__step"><div class="mhw__pic"><div class="ph">Higgsfield photo:<br>smiling woman</div><span class="mhw__num">3</span></div><div class="mhw__txt"><h3>Make it yours</h3><p>One coat for a hint, two for more. Top up after coffee or lunch.</p></div></li>
+</ol><p class="mhw__note">One sheer pink for everyone. Your own lip color shows through.</p></section>
+<style>
+.mhw{background:var(--mhw-bg);color:var(--mhw-ink);border-radius:28px;padding:44px 40px;margin:24px auto;max-width:1200px;position:relative;overflow:hidden}
+.mhw__head{text-align:center;margin-bottom:30px}
+.mhw__kick{margin:0 0 6px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--mhw-accent)}
+.mhw__title{margin:0;font-size:clamp(28px,3.4vw,42px);line-height:1.08}
+.mhw__steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.mhw__step{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.mhw__step:not(:last-child)::after{content:"";position:absolute;top:96px;right:-34px;width:40px;height:22px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 22'%3E%3Cpath d='M2 14 C12 2 24 2 34 10' fill='none' stroke='%23B08636' stroke-width='2' stroke-dasharray='3 4' stroke-linecap='round'/%3E%3Cpath d='M30 5 L35 10 L29 13' fill='none' stroke='%23B08636' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.mhw__pic{position:relative;width:200px;aspect-ratio:4/5;border-radius:100px 100px 22px 22px;overflow:visible;margin-bottom:18px}
+.mhw__pic img,.mhw__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:100px 100px 22px 22px;display:block;background:#fff}
+.mhw__step:nth-child(2) .mhw__pic{transform:rotate(-2.5deg)} .mhw__step:nth-child(3) .mhw__pic{transform:rotate(2deg)}
+.mhw__num{position:absolute;left:-10px;bottom:-12px;width:48px;height:48px;border-radius:50%;background:var(--mhw-accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;box-shadow:0 6px 14px rgba(0,0,0,.18);transform:rotate(-8deg)}
+.mhw__txt h3{margin:0 0 6px;font-size:22px}
+.mhw__txt p{margin:0 auto;max-width:250px;font-size:15.5px;line-height:1.45;opacity:.82}
+.mhw__note{text-align:center;margin:26px 0 0;font-size:13px;opacity:.7}
+@media (max-width:749px){.mhw{padding:32px 18px;border-radius:20px}.mhw__steps{grid-template-columns:1fr;gap:22px}.mhw__step{flex-direction:row;text-align:left;gap:16px}.mhw__step::after{display:none}.mhw__pic{width:112px;flex:none;margin:0}.mhw__num{width:36px;height:36px;font-size:16px}.mhw__txt p{margin:0}}
+</style>
+<script>/* pull the section CSS from the liquid file so preview == real */</script>
+</body></html>
