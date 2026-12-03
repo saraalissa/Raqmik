@@ -31,6 +31,8 @@
 ## Media buying — Sara's rules (22 Nov)
 - Always follow `meva/ads/MEDIA-BUYING-RULES.md` for every test / scale / kill decision: wait for 2–3× AOV spend and 2–3 days; no sale → off and analyse; sale → +30% (not double); 10 profitable sales → duplicate creative into a CBO scaling campaign (1 broad ad set, winners only) and keep it running in testing too.
 
+- 3 Dec: Sara's daily cap: total Meta spend must NOT exceed $25/day (about £19/day) across all ad sets combined, until she says otherwise.
+
 ## Marketing council — Sara's instruction (2 Dec)
 - Use the `marketing-council` skill (.claude/skills/marketing-council) for every major marketing decision (offer, pricing, positioning, launch, ad strategy, site changes).
 - When Sara asks to "evaluate everything" (تقيم كلشي), run the FULL council (all 12 advisors) on the whole business, label it as simulation, and save it to `meva/strategy/<date>-FULL-COUNCIL.md`. Latest: meva/strategy/2026-12-02-FULL-COUNCIL.md.
