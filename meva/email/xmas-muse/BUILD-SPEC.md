@@ -30,6 +30,6 @@ Copy is final and used word for word. Ready-to-paste HTML: `christmas-thank-you.
 9. **Footer** (background #F6E3DD): "Mëva · info@trymeva.co", 12px #8E5A4E. Shopify adds the address and unsubscribe link here.
 
 ## Checks before sending
-- Delivery line updated by Sara (3 Dec): "processing takes 2–3 business days and tracked delivery takes up to 12 business days" (matches the website).
+- Delivery line (3 Dec, Sara): no "first batch". Now: "December is Royal Mail's busiest time of year, so processing takes 2–3 business days and tracked delivery takes up to 12 business days." No "high demand" wording (we cannot back it up).
 - Audience: all customers tagged `waitlist`; exclude anyone who has already ordered.
 - Send a test to Sara on a phone first.
