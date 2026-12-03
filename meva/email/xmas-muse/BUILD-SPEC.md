@@ -29,7 +29,7 @@ Copy is final and used word for word. Ready-to-paste HTML: `christmas-thank-you.
 8. **Text** (padding 22/32/30): "One honest note: …" / "Your first jar is covered by our first-jar guarantee." / "If you have any questions, just reply … straight to me." Then "Sara" in Georgia italic 20px #3D0F27, and "Founder, Mëva" in 15px #8E5A4E.
 9. **Footer** (background #F6E3DD): "Mëva · info@trymeva.co", 12px #8E5A4E. Shopify adds the address and unsubscribe link here.
 
-## Checks before sending (please confirm)
-- **Delivery time doesn't match the website.** The email says "tracked delivery takes **5–7** business days"; the website, FAQ and new pages say "**up to 12** business days". One of them must change before sending, so the customer sees one answer. (Copy left unchanged here as instructed.)
-- Audience count: the brief says 49 women; Shopify shows 56 customers tagged `waitlist`. Exclude anyone who has already ordered.
+## Checks before sending
+- Delivery line updated by Sara (3 Dec): "processing takes 2–3 business days and tracked delivery takes up to 12 business days" (matches the website).
+- Audience: all customers tagged `waitlist`; exclude anyone who has already ordered.
 - Send a test to Sara on a phone first.
