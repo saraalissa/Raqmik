@@ -108,3 +108,15 @@ Total live: £50/day. R5 (£15 CBO) created but PAUSED; launching it needs rebal
 - Final test totals 24–25 Nov: spend £139.58, 25 link clicks (~£5.60/click), 1 purchase (#1002, 1 jar £24.99, Daily ad set). No spend 26–27 Nov (confirmed).
 - Diagnosis (with Clarity 24–27 Nov): traffic cost in Black Friday week + Purchase objective on a new pixel; no site fault; first screen is the weak point.
 - Next test (proposed): from Tue 1 Dec, one ad set, 1.4 creative, ~£40/day for 7 days without toggling, judge at 150–200 clicks; 3-for-2 offer in the first gallery image.
+
+## 3 Dec 2026: Christmas ads rebuilt with the real product (ALL PAUSED, waiting for Sara)
+Images: meva/ads/2026-12-christmas/v3-real-product/ (matte raspberry-pink bell gummies, real jar).
+| Ad set | Ad | Image | Landing page |
+|---|---|---|---|
+| XM1 120247648366150424 | 120247667763230424 XM_A_jar_v3_real_to_offerpage | A-jar-luxe | /pages/christmas-3-for-2 |
+| XM2 120247648367980424 | 120247667768910424 XM_B_woman_v3_real_to_offerpage | B-woman-laugh | /pages/christmas-3-for-2 |
+| XM3 120247667772230424 (new, dup of XM1) | 120247668683060424 XM_winner_v3_real_to_advertorial | xmas-winner-feed | /pages/why-we-print-the-dose |
+| XM4 120247667776720424 (new, dup of XM1) | 120247668691090424 XM_gummyvspill_v3_real_to_listicle | xmas-gummies-vs-pill | /pages/tablet-powder-or-gummy |
+- Old glossy-gummy ads 120247648435110424 and 120247648428520424 paused (no longer match the product).
+- All creative "enhancements" OPT_OUT. UTMs: utm_campaign=meva_xmas, utm_term={{adset.name}}, utm_content={{ad.name}}.
+- Nothing enabled. Needs Sara: daily budget per ad set (proposed £30), and account spending limit raised (about £65 left).
