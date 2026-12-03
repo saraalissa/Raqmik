@@ -1,6 +1,6 @@
 # Christmas waitlist email: build spec for Shopify Email (3 Dec 2026)
 
-Copy is final and used word for word. Ready-to-paste HTML: `christmas-thank-you.html` (paste into a **Custom HTML/Liquid** section, or rebuild with the sections below). Preview: `PREVIEW.jpg` (desktop + phone).
+Copy is final and used word for word. Ready-to-paste HTML: `1-christmas-thank-you.html` (the welcome and emails 2 and 3 use the same design: `0-welcome.html`, `2-whats-in-the-jar.html`, `3-ends-wednesday.html`) (paste into a **Custom HTML/Liquid** section, or rebuild with the sections below). Preview of all 4: `PREVIEW-ALL-4.jpg` (desktop + phone).
 
 **Subject:** a little Christmas thank-you
 **Sender:** Sara at Mëva <info@trymeva.co>
