@@ -120,3 +120,4 @@ Images: meva/ads/2026-12-christmas/v3-real-product/ (matte raspberry-pink bell g
 - Old glossy-gummy ads 120247648435110424 and 120247648428520424 paused (no longer match the product).
 - All creative "enhancements" OPT_OUT. UTMs: utm_campaign=meva_xmas, utm_term={{adset.name}}, utm_content={{ad.name}}.
 - Nothing enabled. Needs Sara: daily budget per ad set (proposed £30), and account spending limit raised (about £65 left).
+- 3 Dec (Sara: bring back the old winner 1.4 with matte gummies): the 1.4 "no hunting for the number" image was already re-made with the real matte gummies (v3 xmas-winner-feed). Added a 2nd ad in XM3: 120247669725440424 XM_winner_v3_real_to_PDP → product page (the path that got sale #1002), next to the advertorial version. PAUSED. Sara's cap: $25/day total.
