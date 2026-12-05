@@ -1,0 +1,128 @@
+{%- comment -%}
+  Mëva listicle v3 (3 Dec 2026), rebuilt on the swipe-file pattern (AG1 / Prepared Hero / Ka'Chava):
+  "N reasons" headline without the brand name, numbered reason modules (big number, short title, one image,
+  1-3 short paragraphs), fact bands every 2 reasons, sales reasons last, 3 CTAs, one final offer card.
+  Honest version: no invented reviews, experts, press logos, counts, countdowns or scarcity.
+{%- endcomment -%}
+{%- assign brand = 'Mëva' -%}
+{%- assign l_now = 'now' | date: '%s' | plus: 0 -%}
+{%- if l_now <= 1798156799 -%}{%- assign l_x = true -%}{%- else -%}{%- assign l_x = false -%}{%- endif -%}
+{%- capture l_cta -%}{% if l_x %}Get 3 jars for the price of 2 &raquo;{% else %}See the packs &raquo;{% endif %}{%- endcapture -%}
+{% render 'meva-sw-css' %}
+<style>
+.mv5 .sw-rs{padding:22px 0 8px;border-top:1.5px solid var(--line);margin-top:22px}
+.mv5 .sw-r{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.mv5 .sw-r.alt .sw-r-img{order:2}
+.mv5 .sw-r-img{border-radius:16px;overflow:hidden;background:var(--lilac)}
+.mv5 .sw-r-img img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.mv5 .sw-r-n{display:flex;gap:10px;align-items:baseline;margin:0 0 8px}
+.mv5 .sw-r-n b{font-family:var(--display);font-weight:900;font-size:52px;line-height:.85;color:var(--berry);letter-spacing:-.05em}
+.mv5 .sw-r h2{margin:0!important;font-size:clamp(22px,3.2vw,28px)!important}
+.mv5 .sw-r p{font-size:17px;line-height:1.62}
+.mv5 .sw .wrap.wide{max-width:860px}
+@media (max-width:700px){.mv5 .sw-r{grid-template-columns:1fr;gap:12px}.mv5 .sw-r.alt .sw-r-img{order:0}}
+</style>
+<div class="mv5"><div class="sw">
+  <div class="sw-adl">Advertisement &middot; from {{ brand }}</div>
+  <div class="sw-trust"><span>180mg on the front</span><span>No subscription</span><span>First-jar guarantee</span></div>
+  <div class="wrap wide">
+    <div class="sw-mast"><b>The No Drama Letter</b><span>By {{ brand }}</span></div>
+    <header class="sw-hd" style="max-width:700px">
+      <p class="sw-cat">Magnesium &middot; 3 min read</p>
+      <h1>7 reasons this is the magnesium you&#39;ll <em>actually finish</em></h1>
+      <p class="sw-sub">Most of us don&#39;t need another tub at the back of the cupboard. Here&#39;s why we think a berry gummy is worth a go if you&#39;re 45+, and the honest catches too.</p>
+      <div class="sw-by"><i>m</i><span><b>The {{ brand }} team</b> &middot; Updated {{ 'now' | date: '%-d %B %Y' }}</span></div>
+    </header>
+
+    <section class="sw-rs"><div class="sw-r">
+      <div class="sw-r-img">{{ 'meva-g3-01.jpg' | file_img_url: '900x' | img_tag: 'Mëva jar with 180mg magnesium printed on the front' }}</div>
+      <div><div class="sw-r-n"><b>1</b><h2>The dose is on the front</h2></div>
+        <p>Some magnesium labels lead with the weight of the whole compound. The magnesium you actually take is a smaller number, often on the back.</p>
+        <p>Ours says it where you can see it: <b>180mg of magnesium in your two a day, 48% of the daily reference intake.</b> No maths in the shop.</p></div>
+    </div></section>
+
+    <section class="sw-rs"><div class="sw-r alt">
+      <div class="sw-r-img">{{ 'meva-g3-03.jpg' | file_img_url: '900x' | img_tag: 'Two soft berry gummies in a hand next to a cup of tea' }}</div>
+      <div><div class="sw-r-n"><b>2</b><h2>Two gummies. Four seconds. No water.</h2></div>
+        <p>No tablet the size of your thumb, no powder to mix. You chew two soft berry gummies with your morning tea and that&#39;s it.</p>
+        <p><b>A supplement only works if you take it.</b> This one is easy to take.</p></div>
+    </div></section>
+
+    <div class="sw-band" style="max-width:660px;margin-left:auto;margin-right:auto"><b>180mg</b><span>magnesium in two gummies a day (48% NRV), printed on the front of every jar.</span></div>
+
+    <section class="sw-rs"><div class="sw-r">
+      <div class="sw-r-img">{{ 'meva-g3-04.jpg' | file_img_url: '900x' | img_tag: 'Close-up of a soft matte berry gummy' }}</div>
+      <div><div class="sw-r-n"><b>3</b><h2>It tastes like berries, so you remember it</h2></div>
+        <p>Soft and matte, with a natural berry flavour. It feels more like a small treat than a chore, which is the whole point.</p>
+        <p>Set with plant pectin, not gelatine: <b>vegan, with no declared allergens.</b></p></div>
+    </div></section>
+    <div style="max-width:660px;margin:0 auto"><a class="sw-cta" href="#sw-end">{{ l_cta }}</a><p class="sw-ctas">{% if l_x %}Christmas offer ends Wednesday 24 December &middot; {% endif %}free UK delivery on 2+ jars</p></div>
+
+    <section class="sw-rs"><div class="sw-r alt">
+      <div class="sw-r-img">{{ 'm9-kettle.jpg' | file_img_url: '900x' | img_tag: 'Mëva jar on a kitchen counter next to the kettle' }}</div>
+      <div><div class="sw-r-n"><b>4</b><h2>Magnesium does real, authorised things</h2></div>
+        <p>In the UK, a supplement can only say what&#39;s been scientifically assessed. For magnesium, that includes:</p>
+        <ul class="sw-sum" style="border:0;padding:0;margin:0 0 10px"><li>Contributes to the reduction of tiredness and fatigue</li><li>Contributes to normal psychological function</li><li>Contributes to normal muscle function</li></ul>
+        <p>That&#39;s what we say, and it&#39;s all we&#39;ll say.</p></div>
+    </div></section>
+
+    <div class="sw-band" style="max-width:660px;margin-left:auto;margin-right:auto"><b>2.56g</b><span>sugar in your two a day (12 kcal). It&#39;s a gummy, so there is some. We&#39;d rather tell you than hide it.</span></div>
+
+    <section class="sw-rs"><div class="sw-r">
+      <div class="sw-r-img">{{ 'meva-honest.jpg' | file_img_url: '900x' | img_tag: 'Woman holding a jar of Mëva' }}</div>
+      <div><div class="sw-r-n"><b>5</b><h2>The honest bits are on the label too</h2></div>
+        <p>The full nutrition table is on the jar: the form (magnesium citrate), the amount per gummy (90mg), the sugar, the calories.</p>
+        <p>And the catches we&#39;d tell a friend: <b>per mg, tablets are usually cheaper.</b> If you&#39;re happy swallowing them every day, that&#39;s fine. This is for the rest of us.</p></div>
+    </div></section>
+
+    <section class="sw-rs"><div class="sw-r alt">
+      <div class="sw-r-img">{{ 'meva-g3-08.jpg' | file_img_url: '900x' | img_tag: 'First-jar guarantee' }}</div>
+      <div><div class="sw-r-n"><b>6</b><h2>Finish your first jar. Not for you? We refund it.</h2></div>
+        <p>Give it the full 30 days. If it isn&#39;t for you, email us within 45 days of delivery and we&#39;ll refund your first jar. First order, one per household.</p>
+        <p><b>No subscription either.</b> One-off purchase, nothing renews, nothing to cancel.</p></div>
+    </div></section>
+
+    <section class="sw-rs"><div class="sw-r">
+      <div class="sw-r-img">{{ 'meva-xmas-jar.png' | file_img_url: '900x' | img_tag: 'Mëva jar with Christmas decorations' }}</div>
+      <div><div class="sw-r-n"><b>7</b><h2>{% if l_x %}Buy 2 jars, get the 3rd free, until Christmas Eve{% else %}Free UK delivery on 2 or more jars{% endif %}</h2></div>
+        {% if l_x %}<p>Until Wednesday 24 December, when you buy 2 jars the 3rd one is free: <b>3 jars for £49.98, about 56p a day</b>, with free UK delivery. Or 5 jars for £74.97 if you&#39;d like to stock up.</p>
+        <p>December is Royal Mail&#39;s busiest month, so think of it as a treat for you in January.</p>
+        {% else %}<p>Three months of two-a-day in one go, with free UK delivery on 2 or more jars.</p>{% endif %}</div>
+    </div></section>
+  </div>
+
+  <div class="wrap">
+    <h2>If you made it to #7&hellip;</h2>
+    <p>&hellip;you&#39;re probably the woman who&#39;s bought magnesium before and never finished the tub. That&#39;s exactly who we made {{ brand }} for: <b>two berry gummies a day, 180mg on the front, nothing to renew.</b></p>
+    <a class="sw-cta" href="#sw-end">{{ l_cta }}</a><p class="sw-ctas">First-jar guarantee &middot; no subscription</p>
+
+    <div class="sw-offer" id="sw-end">
+      <div class="sw-offer-h">{% if l_x %}Christmas offer &middot; ends Wed 24 Dec{% else %}Choose your pack{% endif %}</div>
+      <div class="sw-offer-b">
+        {{ 'packjar3.png' | file_img_url: '700x' | img_tag: 'Three jars of Mëva' }}
+        <div><h3>{% if l_x %}Buy 2, get the 3rd free{% else %}{{ brand }} Magnesium Berry Gummies{% endif %}</h3>
+          <ul class="sw-sum"><li>180mg magnesium in your two a day</li><li>Vegan, gelatine-free, berry flavour</li><li>Free UK delivery on 2+ jars</li><li>First-jar guarantee</li><li>No subscription, nothing renews</li></ul></div>
+      </div>
+      <div class="sw-offer-f">{% render 'meva-buybox', bb_id: 'lb1', compact: true %}</div>
+    </div>
+
+    <h2>Before you order</h2>
+    <ul class="sw-x">
+      <li><b>Delivery:</b> December is Royal Mail&#39;s busiest month. Processing takes 2&ndash;3 business days, then tracked delivery takes up to 12 business days.</li>
+      <li><b>Sugar:</b> 2.56g for your two a day.</li>
+      <li><b>Medication or pregnancy:</b> check with your GP or pharmacist first.</li>
+    </ul>
+    <div class="sw-faq">
+      <details><summary>How many do I take?</summary><p>Adults: two gummies a day, chewed. Do not exceed the stated dose.</p></details>
+      <details><summary>Is there a subscription?</summary><p>No. One-off purchase, nothing renews.</p></details>
+      <details><summary>Is it vegan?</summary><p>Yes, it&#39;s set with plant pectin, not gelatine. No declared allergens.</p></details>
+    </div>
+    <p class="sw-fine">This page is an advertisement from {{ brand }}. It compares types of product, not named brands. Food supplement. Do not exceed the stated dose. Food supplements should not be used as a substitute for a varied diet and a healthy lifestyle. Keep out of reach of children.</p>
+  </div>
+</div>
+<div class="sw-sb" id="sw-sb"><div><b>180mg. On the front.</b><small>{% if l_x %}Buy 2, get 1 free &middot; ends 24 Dec{% else %}Free UK delivery on 2+ jars{% endif %}</small></div><a class="btn" href="#sw-end">See packs &rarr;</a></div>
+</div>
+{% render 'meva-sw-js' %}
+{% schema %}
+{ "name": "Mëva listicle v3 (swipe)", "settings": [], "presets": [{ "name": "Mëva listicle v3 (swipe)" }] }
+{% endschema %}

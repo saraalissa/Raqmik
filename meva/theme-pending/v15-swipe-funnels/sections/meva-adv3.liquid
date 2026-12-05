@@ -1,0 +1,122 @@
+{%- comment -%}
+  Mëva advertorial v4 (3 Dec 2026), rebuilt on the swipe-file pattern (Feals / Manna / CerviCorrect / Miracle Made):
+  editorial masthead + byline, guarantee seal above the hero, 3-point summary, short paragraphs with bold,
+  skimmable H2 claims: pain -> failed alternatives (red X) -> the real reason (label diagram) -> how to check ->
+  reveal -> habit -> authorised claims -> honest small print -> future pacing (X X X tick) -> fork close -> offer card.
+  For the "no hunting for the number" ad. Honest version: no invented people, reviews, press, counts or scarcity.
+{%- endcomment -%}
+{%- assign brand = 'Mëva' -%}
+{%- assign a_now = 'now' | date: '%s' | plus: 0 -%}
+{%- if a_now <= 1798156799 -%}{%- assign a_x = true -%}{%- else -%}{%- assign a_x = false -%}{%- endif -%}
+{%- capture a_cta -%}{% if a_x %}Get 3 jars for the price of 2 &raquo;{% else %}See the packs &raquo;{% endif %}{%- endcapture -%}
+{% render 'meva-sw-css' %}
+<div class="mv5"><div class="sw">
+  <div class="sw-adl">Advertisement &middot; from {{ brand }}</div>
+  <div class="wrap">
+    <div class="sw-mast"><b>The No Drama Letter</b><span>Supplements</span></div>
+    <header class="sw-hd">
+      <h1>The big number on a magnesium jar is often <em>not what you take.</em> Here&#39;s how to check in 10 seconds.</h1>
+      <div class="sw-by"><i>m</i><span><b>The {{ brand }} team</b> &middot; Updated {{ 'now' | date: '%-d %B %Y' }} &middot; 4 min read</span></div>
+      <div class="sw-seal"><i>FIRST<br>JAR<br>GUAR.</i><span><b>Finish your first jar. Not for you? We&#39;ll refund it.</b> Claim within 45 days of delivery.</span></div>
+      <div class="sw-img">{{ 'm9-jar.jpg' | file_img_url: '1100x' | img_tag: 'Mëva jar with 180mg magnesium printed on the front' }}<figcaption>The number on the front of our jar is the magnesium you take: 180mg in two gummies.</figcaption></div>
+    </header>
+    <ul class="sw-sum">
+      <li>Why the biggest number on many labels isn&#39;t the dose</li>
+      <li>How to check any magnesium label in 10 seconds</li>
+      <li>Why so many tubs end up at the back of the cupboard, and what to do instead</li>
+    </ul>
+
+    <h2>You&#39;re not bad at taking supplements</h2>
+    <p>You buy the magnesium. You take it for a week, maybe two. Then the tub slowly moves to the back of the cupboard.</p>
+    <p>Sound familiar? <b>It isn&#39;t a willpower problem.</b> Most supplements are just a bit of a faff, and the labels don&#39;t help.</p>
+
+    <h2>Why the usual options don&#39;t stick</h2>
+    <ul class="sw-x">
+      <li><b>Big tablets:</b> often large, and you need a glass of water every time.</li>
+      <li><b>Powders:</b> one more thing to mix every day, and the taste varies a lot.</li>
+      <li><b>Confusing labels:</b> you can&#39;t easily tell how much magnesium you&#39;re actually getting.</li>
+    </ul>
+
+    <h2>The real reason: the compound isn&#39;t the mineral</h2>
+    <p>Magnesium in a supplement is always bound to something else, like citrate. Some labels print the weight of the <b>whole compound</b> in big type. The magnesium inside is a smaller number, often only on the back.</p>
+    <div class="sw-lbl"><small>Example label &middot; for illustration only</small><div class="r"><span>Magnesium citrate</span><span>1,000mg</span></div><div class="r"><span>of which magnesium</span><span class="q">much less</span></div><div class="r"><span>Per how many pieces?</span><span class="q">check</span></div></div>
+    <p>Nothing about that is illegal, and the full information is usually there. But if you&#39;re tired and you&#39;ve got two minutes in the shop, <b>the big number does the talking.</b></p>
+
+    <h2>How to check any magnesium label in 10 seconds</h2>
+    <ol class="sw-steps">
+      <li><span><b>Find &ldquo;magnesium&rdquo; on its own,</b> in mg, not the compound (citrate, oxide, glycinate&hellip;).</span></li>
+      <li><span><b>Check how many pieces</b> that amount is for: one tablet, two gummies, a scoop?</span></li>
+      <li><span><b>Look for the % NRV,</b> the share of the daily reference intake. 100% is the full daily amount.</span></li>
+    </ol>
+    <a class="sw-cta" href="#sw-end">{{ a_cta }}</a><p class="sw-ctas">{% if a_x %}Christmas offer ends Wednesday 24 December &middot; {% endif %}free UK delivery on 2+ jars</p>
+
+    <h2>So we made the label do the work</h2>
+    <p>{{ brand }} puts the number that matters on the front of the jar: <b>180mg of magnesium in your two a day, 48% NRV.</b></p>
+    <ul class="sw-sum">
+      <li>90mg magnesium in every gummy, 180mg in two</li>
+      <li>The form named: magnesium citrate</li>
+      <li>Full nutrition table, including the sugar: 1.28g per gummy</li>
+    </ul>
+    <div class="sw-img">{{ 'meva-g3-01.jpg' | file_img_url: '1100x' | img_tag: 'Mëva jar, 2 a day, 180mg' }}</div>
+
+    <h2>Two gummies, four seconds, no water</h2>
+    <p>The second fix is the format. {{ brand }} is <b>a soft, matte berry gummy you chew straight from the jar</b>: no glass of water, no mixing, done with your morning tea.</p>
+    <p>A supplement only works if you take it. Making it easy to take is half the job.</p>
+    <div class="sw-img">{{ 'meva-g3-03.jpg' | file_img_url: '1100x' | img_tag: 'Two gummies in a hand next to a cup of tea' }}<figcaption>Two a day. Natural berry flavour. Vegan and gelatine-free.</figcaption></div>
+
+    <h2>What magnesium does (and what we won&#39;t say)</h2>
+    <p>In the UK, a supplement can only make health claims that have been scientifically assessed and authorised. For magnesium, those include:</p>
+    <ul class="sw-sum">
+      <li>Contributes to the reduction of tiredness and fatigue</li>
+      <li>Contributes to normal psychological function</li>
+      <li>Contributes to normal functioning of the nervous system</li>
+      <li>Contributes to normal muscle function</li>
+    </ul>
+    <p>That&#39;s our list. You won&#39;t see us promise anything else, because we can&#39;t back it up.</p>
+
+    <h2>The honest small print</h2>
+    <ul class="sw-x">
+      <li>It contains sugar: <b>2.56g for your two a day</b>. It&#39;s a gummy.</li>
+      <li>Per mg, <b>tablets are usually cheaper.</b> If you&#39;re happy swallowing them daily, that&#39;s fine.</li>
+      <li>December is Royal Mail&#39;s busiest month: processing takes 2&ndash;3 business days, then <b>tracked delivery takes up to 12 business days.</b></li>
+    </ul>
+
+    <h2>Picture your mornings in January</h2>
+    <ul class="sw-x">
+      <li>No glass of water to swallow tablets with</li>
+      <li>No powder to mix</li>
+      <li>No guessing how much magnesium you&#39;re getting</li>
+      <li class="ok"><b>Just two berry gummies with your tea, and 180mg you can read on the front.</b></li>
+    </ul>
+
+    <h2>Two ways this can go</h2>
+    <div class="sw-fork">
+      <div class="a"><b>Option 1</b>Keep things as they are. The big number stays on the front, the tubs stay in the cupboard.</div>
+      <div class="b"><b>Option 2</b>Try {{ brand }} for 30 days. Finish your first jar. Not for you? Email us within 45 days of delivery and we&#39;ll refund it.</div>
+    </div>
+
+    <div class="sw-offer" id="sw-end">
+      <div class="sw-offer-h">{% if a_x %}Christmas offer &middot; ends Wed 24 Dec{% else %}Choose your pack{% endif %}</div>
+      <div class="sw-offer-b">
+        {{ 'packjar3.png' | file_img_url: '700x' | img_tag: 'Three jars of Mëva' }}
+        <div><h3>{% if a_x %}Buy 2, get the 3rd free{% else %}{{ brand }} Magnesium Berry Gummies{% endif %}</h3>
+          <ul class="sw-sum"><li>180mg magnesium, on the front</li><li>Two berry gummies a day, no water</li><li>Free UK delivery on 2+ jars</li><li>First-jar guarantee</li><li>No subscription, nothing renews</li></ul></div>
+      </div>
+      <div class="sw-offer-f">{% render 'meva-buybox', bb_id: 'ab2', compact: true %}</div>
+    </div>
+
+    <div class="sw-faq">
+      <details><summary>Is there a subscription?</summary><p>No. One-off purchase, nothing renews.</p></details>
+      <details><summary>How many do I take?</summary><p>Adults: two gummies a day, chewed. Do not exceed the stated dose.</p></details>
+      <details><summary>Is it vegan?</summary><p>Yes, it&#39;s set with plant pectin, not gelatine. Suitable for vegetarians and vegans. No declared allergens.</p></details>
+      <details><summary>Can I take it with medication, or if I&#39;m pregnant?</summary><p>Please check with your GP or pharmacist first. Not suitable during pregnancy or breastfeeding unless advised by a healthcare professional.</p></details>
+    </div>
+    <p class="sw-fine">This page is an advertisement from {{ brand }}. Food supplement. Do not exceed the stated dose. Food supplements should not be used as a substitute for a varied diet and a healthy lifestyle. Keep out of reach of children.</p>
+  </div>
+</div>
+<div class="sw-sb" id="sw-sb"><div><b>180mg. On the front.</b><small>{% if a_x %}Buy 2, get 1 free &middot; ends 24 Dec{% else %}Free UK delivery on 2+ jars{% endif %}</small></div><a class="btn" href="#sw-end">Try it &rarr;</a></div>
+</div>
+{% render 'meva-sw-js' %}
+{% schema %}
+{ "name": "Mëva advertorial v4", "settings": [], "presets": [{ "name": "Mëva advertorial v4" }] }
+{% endschema %}

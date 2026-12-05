@@ -1,0 +1,9 @@
+<script>
+(function(){
+  var sb=document.getElementById('sw-sb');if(!sb)return;
+  var end=document.getElementById('sw-end'),vis=false;
+  if('IntersectionObserver' in window&&end){new IntersectionObserver(function(es){vis=es[0].isIntersecting;upd()}).observe(end)}
+  function upd(){sb.classList.toggle('on',!vis&&window.scrollY>500)}
+  window.addEventListener('scroll',upd,{passive:true});
+})();
+</script>
